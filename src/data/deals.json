@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-11T10:46:55.489Z",
+  "generatedAt": "2026-12-12T10:52:48.132Z",
   "deals": [
     {
       "id": "dl_ajd-card-event_8f352758faf3037b",
@@ -112,6 +112,64 @@
       }
     },
     {
+      "id": "dl_clien-jirum_2568db4e85a0efdb",
+      "slug": "clien-jirum-board-jirum-d97502b3",
+      "title": "[안드로이드] Pixa Studio 사진 편집 앱 일시 무료 배포",
+      "summary": "정가 7,999원의 안드로이드 사진 편집 앱 Pixa Studio를 12월 19일까지 무료로 내려받을 수 있습니다.",
+      "description": "구글 플레이스토어에서 평소 7,999원에 판매되던 사진 편집 앱 'Pixa Studio'가 12월 19일까지 한시적으로 무료 배포됩니다.",
+      "brand": {
+        "name": "구글 플레이스토어"
+      },
+      "category": "app",
+      "dealType": "free",
+      "difficulty": "easy",
+      "price": {
+        "original": 7999,
+        "final": 0,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-12T00:00:00+09:00",
+        "endAt": "2026-12-19T23:59:59+09:00"
+      },
+      "benefit": {
+        "amount": 7999,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://play.google.com/store/apps/details?id=com.sbg.pixastudio",
+        "label": "플레이스토어 바로가기"
+      },
+      "howTo": [
+        "제공된 구글 플레이스토어 링크에 접속합니다.",
+        "앱 설치 또는 라이브러리에 추가를 눌러 다운로드합니다."
+      ],
+      "caution": ["무료 배포 기간(12월 19일)이 지나면 정상 가격으로 전환됩니다."],
+      "tags": [
+        "안드로이드",
+        "무료앱",
+        "PixaStudio",
+        "구글플레이",
+        "사진편집",
+        "일시무료",
+        "앱테크"
+      ],
+      "source": {
+        "name": "클리앙 알뜰구매",
+        "url": "https://www.clien.net/service/board/jirum/19306675",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-12T10:52:48.132Z"
+      }
+    },
+    {
       "id": "dl_clien-jirum_6f11a175bfaa032e",
       "slug": "clien-jirum-board-jirum-f408cea8",
       "title": "롯데온 롯데리아 불고기 버거 세트 지류교환권 10장",
@@ -207,6 +265,56 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-05T02:45:34.251Z"
+      }
+    },
+    {
+      "id": "dl_clien-jirum_92c7355f74e8dedf",
+      "slug": "clien-jirum-board-jirum-4c3ba49b",
+      "title": "336: 금연·전자담배 끊기 평생 이용권 인앱 결제 일시 무료",
+      "summary": "평소 19유로 상당의 금연 앱 '336' 평생 이용권(IAP)을 한시적으로 0원에 무료 제공합니다.",
+      "description": "평소 19유로에 판매되는 금연 앱 '336: 금연·전자담배 끊기'의 평생 이용권 인앱 결제가 한시적으로 무료로 배포 중입니다. 앱 설치 후 설정에서 전체 이용권 구매 시 ₩0 결제를 확인하고 참여할 수 있습니다.",
+      "brand": {
+        "name": "336"
+      },
+      "category": "app",
+      "dealType": "free",
+      "difficulty": "easy",
+      "price": {
+        "final": 0,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-11T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://apps.apple.com/kr/app/336-%EA%B8%88%EC%97%B0-%EC%A0%84%EC%9E%90%EB%8B%B4%EB%B0%B0-%EB%81%8A%EA%B8%B0-14%EC%9D%BC-%EB%8B%88%EC%BD%94%ED%8B%B4-%EB%94%94%ED%86%A1%EC%8A%A4/id6762017677",
+        "label": "앱스토어 바로가기"
+      },
+      "howTo": [
+        "앱 설치 및 실행 후 초기 설문 진행",
+        "메인 화면 우측 하단 설정 선택",
+        "'전체 이용권 구매' 메뉴 클릭",
+        "'전체 이용권 구매 - ₩0' 표시 확인 후 인앱 결제 진행"
+      ],
+      "caution": [
+        "기간 한정 혜택이므로 결제창에서 최종 결제 금액이 ₩0(무료)인지 반드시 확인 후 진행하세요."
+      ],
+      "tags": ["금연", "전자담배", "일시무료", "인앱결제", "앱스토어", "구글플레이", "336"],
+      "source": {
+        "name": "클리앙 알뜰구매",
+        "url": "https://www.clien.net/service/board/jirum/19306477",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-12T10:52:48.132Z"
       }
     },
     {
@@ -709,6 +817,53 @@
       }
     },
     {
+      "id": "dl_dealbada-hotdeal_01e41f2e43b3a422",
+      "slug": "dealbada-hotdeal-bbs-board-php-f2f53393",
+      "title": "볼빅 겨울 골프웨어 기획전 및 20만원 이상 구매 혜택",
+      "summary": "볼빅 겨울 골프웨어 행사 28,000원부터, 20만원 이상 구매 시 3만원 쿠폰 및 베이스레이어 1천원 구매 가능",
+      "brand": {
+        "name": "볼빅"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 28000,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-12T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573303&page=1",
+        "label": "딜바다 게시글 확인하기"
+      },
+      "howTo": [
+        "행사 페이지에서 볼빅 골프웨어 행사 상품 선택",
+        "20만원 이상 구매 시 3만원 할인 쿠폰 및 베이스레이어 1,000원 추가 구매 혜택 적용"
+      ],
+      "caution": [
+        "20만원 이상 구매 시에만 3만원 쿠폰 및 베이스레이어 1천원 구매 혜택이 적용됩니다."
+      ],
+      "tags": ["볼빅", "골프웨어", "네이버", "겨울의류", "기획전", "골프", "할인"],
+      "source": {
+        "name": "딜바다 국내핫딜",
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573303&page=1",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "method": "llm",
+        "confidence": 0.85
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-12T10:52:48.132Z"
+      }
+    },
+    {
       "id": "dl_dealbada-hotdeal_6349d1860355a75c",
       "slug": "dealbada-hotdeal-bbs-board-php-67dd1b02",
       "title": "라엘 유기농 순면커버 생리대 8팩 + 입오버 2팩 + 롱라이너 증정",
@@ -880,49 +1035,6 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-11T10:46:55.489Z"
-      }
-    },
-    {
-      "id": "dl_dealbada-hotdeal_dd4fc38e765797cb",
-      "slug": "dealbada-hotdeal-bbs-board-php-156bd9c1",
-      "title": "블랙모어스 칼슘+마그네슘+비타민D 4개월분",
-      "summary": "블랙모어스 칼슘+마그네슘+비타민D 4개월분을 39,900원 무료배송으로 구매할 수 있는 특가",
-      "description": "'한병 더' 배너가 보일 때 행사 진행되는 블랙모어스 영양제 특가입니다. 필수 영양소 배합 및 비타민 B군, K가 포함되어 있습니다.",
-      "brand": {
-        "name": "블랙모어스"
-      },
-      "category": "shopping",
-      "dealType": "discount",
-      "difficulty": "easy",
-      "price": {
-        "final": 39900,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-05T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "link": {
-        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573168&page=1",
-        "label": "딜 확인하기"
-      },
-      "howTo": ["페이지 접속 후 '한병 더' 배너가 노출되는지 확인", "39,900원에 구매 진행"],
-      "caution": ["'한병 더' 배너가 보일 때만 행사가 적용될 수 있습니다."],
-      "tags": ["블랙모어스", "영양제", "칼슘", "마그네슘", "비타민D", "네이버", "특가"],
-      "source": {
-        "name": "딜바다 국내핫딜",
-        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573168&page=1",
-        "collectedAt": "2026-12-05T02:45:34.251Z",
-        "method": "llm",
-        "confidence": 0.85
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-05T02:45:34.251Z"
       }
     },
     {
@@ -1248,9 +1360,8 @@
     {
       "id": "dl_ggcf-culture_a688d6862f6024bd",
       "slug": "ggcf-culture-view-6b1bc06e85a3b159495ad530-f6d5f57e",
-      "title": "풀과 짚 다시 계절을 엮다 교육",
-      "summary": "경기유기농문화체험센터에서 진행하는 풀과 짚 공예 교육 프로그램",
-      "description": "경기유기농문화체험센터에서 진행하는 교육 프로그램으로, 풀과 짚을 활용하여 계절을 엮는 문화 체험 행사입니다.",
+      "title": "경기유기농문화체험센터 풀과 짚 다시 계절을 엮다 무료 교육",
+      "summary": "경기유기농문화체험센터에서 진행되는 '풀과 짚 다시 계절을 엮다' 교육을 무료로 참여할 수 있습니다.",
       "brand": {
         "name": "경기유기농문화체험센터"
       },
@@ -1270,24 +1381,21 @@
       },
       "link": {
         "url": "https://ggc.ggcf.kr/cultureEvents/view/6b1bc06e85a3b159495ad530",
-        "label": "누리집 방문"
+        "label": "상세보기"
       },
-      "howTo": [
-        "경기유기농문화체험센터 누리집 방문",
-        "금요일, 토요일 14:00~16:00 일정 확인 및 참여"
-      ],
-      "caution": ["금요일, 토요일 14:00~16:00에 진행됩니다."],
-      "tags": ["경기문화재단", "경기유기농문화체험센터", "문화행사", "교육", "무료체험"],
+      "howTo": ["경기유기농문화체험센터 방문 및 참여"],
+      "caution": ["금요일 및 토요일 14:00~16:00에 진행됩니다."],
+      "tags": ["경기유기농문화체험센터", "경기문화재단", "무료체험", "무료교육", "문화행사"],
       "source": {
         "name": "경기문화재단 문화행사",
         "url": "https://ggc.ggcf.kr/cultureEvents/view/6b1bc06e85a3b159495ad530",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 0.9
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
+        "updatedAt": "2026-12-12T10:52:48.132Z"
       }
     },
     {
@@ -1942,9 +2050,9 @@
     {
       "id": "dl_kakamuka-nearexpiry_a96db1974bc045de",
       "slug": "kakamuka-nearexpiry-category-display-ea87b07c",
-      "title": "롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g 할인",
-      "summary": "소비기한 임박 롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g을 정가 3,500원에서 할인된 1,300원에 판매합니다.",
-      "description": "까까무카에서 소비기한(2026년 12월 28일) 임박 롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g 제품을 1,300원에 할인 판매합니다.",
+      "title": "롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g",
+      "summary": "소비자가 3,500원에서 63% 할인된 1,300원에 판매 (소비기한 2026년 12월 28일)",
+      "description": "까까무카에서 롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g(소비기한 2026-12-28)을 3,500원에서 1,300원으로 할인 판매합니다.",
       "brand": {
         "name": "롯데"
       },
@@ -1960,7 +2068,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
+        "startAt": "2026-12-12T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -1972,19 +2080,22 @@
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EB%A1%AF%EB%8D%B0-%EC%A7%B1%EC%85%94%EC%9A%94-%EC%8B%A0%EB%A7%9B-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%8C%A9-%EC%8A%A4%EC%9C%84%ED%8B%B0-%EC%9E%90%EB%AA%BD-151g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261228/15868/category/28/display/1/",
         "label": "구매하러 가기"
       },
-      "howTo": ["판매 페이지 접속 후 상품 구매"],
-      "caution": ["소비기한 2026년 12월 28일까지인 임박 상품입니다."],
-      "tags": ["롯데", "짱셔요", "스위티자몽", "간식", "소비기한임박", "할인", "까까무카"],
+      "howTo": ["페이지에 접속하여 상품을 구매합니다."],
+      "caution": [
+        "소비기한이 2026년 12월 28일까지인 임박 상품입니다.",
+        "재고 소진 시 가격이 변동되거나 조기 종료될 수 있습니다."
+      ],
+      "tags": ["롯데", "짱셔요", "젤리", "간식", "임박특가", "까까무카", "할인"],
       "source": {
         "name": "까까무카 소비기한 임박",
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EB%A1%AF%EB%8D%B0-%EC%A7%B1%EC%85%94%EC%9A%94-%EC%8B%A0%EB%A7%9B-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%8C%A9-%EC%8A%A4%EC%9C%84%ED%8B%B0-%EC%9E%90%EB%AA%BD-151g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261228/15868/category/28/display/1/",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
+        "updatedAt": "2026-12-12T10:52:48.132Z"
       }
     },
     {
@@ -2036,9 +2147,9 @@
     {
       "id": "dl_megagtv-refurb_d170a039d426fa62",
       "slug": "megagtv-refurb-product-detail-html-c7ae3f37",
-      "title": "삼성 50인치 4K UHD 스마트 TV (50TU7000) 할인",
-      "summary": "삼성 50인치 4K UHD 스마트 TV를 정가 대비 약 49% 할인된 600,000원에 판매합니다.",
-      "description": "삼성전자의 50인치 4K UHD 스마트 TV(모델명: 50TU7000) 제품입니다. 스탠드 또는 벽걸이 설치가 가능한 모델입니다.",
+      "title": "삼성 50인치 4K UHD 스마트TV (50TU7000)",
+      "summary": "소비자가 118만 원에서 약 49% 할인된 60만 원에 판매",
+      "description": "삼성 50인치 4K UHD 스마트TV(50TU7000) 스탠드/벽걸이 설치 가능 모델 할인 판매. 소비자가 1,180,000원에서 600,000원으로 할인 중입니다.",
       "brand": {
         "name": "삼성전자"
       },
@@ -2054,7 +2165,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
+        "startAt": "2026-12-12T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -2066,22 +2177,18 @@
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
         "label": "구매하러 가기"
       },
-      "howTo": ["상세 페이지 접속", "스탠드 또는 벽걸이 설치 옵션 확인", "구매하기 버튼 클릭"],
-      "caution": [
-        "리퍼브 상품일 수 있으므로 상세 정보를 확인하시기 바랍니다.",
-        "설치 환경에 따라 추가 비용이 발생할 수 있습니다."
-      ],
-      "tags": ["삼성TV", "50인치TV", "4K", "UHD", "스마트TV", "가전할인", "리퍼브", "메가몰"],
+      "howTo": ["판매 페이지 접속 후 옵션 선택 및 결제 진행"],
+      "tags": ["삼성TV", "스마트TV", "4KTV", "50인치TV", "메가몰", "가전할인"],
       "source": {
         "name": "메가몰 리퍼 TV",
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 0.9
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
+        "updatedAt": "2026-12-12T10:52:48.132Z"
       }
     },
     {
@@ -2262,6 +2369,48 @@
       }
     },
     {
+      "id": "dl_ppomppu-hot_45639dfef43540b9",
+      "slug": "ppomppu-hot-zboard-view-php-63ff14bc",
+      "title": "지오다노 기모 테이퍼드 히든밴딩 슬랙스",
+      "summary": "지오다노 기모 테이퍼드 히든밴딩 슬랙스 43,490원 무료배송 특가",
+      "brand": {
+        "name": "지오다노"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 43490,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-12T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756033",
+        "label": "구매하러 가기"
+      },
+      "howTo": ["롯데온 판매 페이지에 접속하여 상품을 구매합니다."],
+      "caution": ["재고 소진 시 조기 품절되거나 가격이 변동될 수 있습니다."],
+      "tags": ["롯데온", "지오다노", "슬랙스", "기모바지", "남성의류", "할인"],
+      "source": {
+        "name": "뽐뿌 뽐뿌게시판",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756033",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "method": "llm",
+        "confidence": 0.85
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-12T10:52:48.132Z"
+      }
+    },
+    {
       "id": "dl_ppomppu-hot_4ce14fb929e18dd1",
       "slug": "ppomppu-hot-zboard-view-php-6080e027",
       "title": "[G마켓] 삼성 비스포크 신형 AI 냉온 직수형 정수기 (RWP70F15BNW)",
@@ -2354,51 +2503,6 @@
       }
     },
     {
-      "id": "dl_ppomppu-hot_56cb184ee0448c24",
-      "slug": "ppomppu-hot-zboard-view-php-154c9da9",
-      "title": "[토스] 종근당건강 락토핏 당케어 300포+코어30포+오늘비움2병",
-      "summary": "종근당건강 락토핏 당케어 300포 세트에 코어 30포와 오늘비움 2병 증정 특가 57,567원 무료배송",
-      "brand": {
-        "name": "종근당건강"
-      },
-      "category": "shopping",
-      "dealType": "discount",
-      "difficulty": "easy",
-      "price": {
-        "final": 57567,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-05T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "link": {
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754240",
-        "label": "뽐뿌에서 확인하기"
-      },
-      "howTo": [
-        "링크를 통해 토스 쇼핑 페이지로 이동합니다.",
-        "락토핏 당케어 300포 증정 구성 상품을 57,567원에 구매합니다."
-      ],
-      "caution": ["재고 소진 시 가격이 변동되거나 조기 마감될 수 있습니다."],
-      "tags": ["토스", "종근당건강", "락토핏", "락토핏당케어", "유산균", "핫딜", "무료배송"],
-      "source": {
-        "name": "뽐뿌 뽐뿌게시판",
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754240",
-        "collectedAt": "2026-12-05T02:45:34.251Z",
-        "method": "llm",
-        "confidence": 0.9
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-05T02:45:34.251Z"
-      }
-    },
-    {
       "id": "dl_ppomppu-hot_5a5fec10e0fbf358",
       "slug": "ppomppu-hot-zboard-view-php-af23182e",
       "title": "G마켓 크록스 바야밴드 클로그",
@@ -2441,6 +2545,49 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-11T10:46:55.489Z"
+      }
+    },
+    {
+      "id": "dl_ppomppu-hot_8603075234f524d5",
+      "slug": "ppomppu-hot-zboard-view-php-ade641dc",
+      "title": "[지마켓] 아이더 라벨르 남성 윈드스토퍼 캐시미어 미들 코트 구스다운자켓",
+      "summary": "지마켓에서 아이더 남성 윈드스토퍼 캐시미어 미들 코트 구스다운을 174,460원 무료배송에 판매합니다.",
+      "description": "캐시미어 소재를 사용한 코트형 구스다운 자켓입니다. 고어텍스 윈드스토퍼 소재가 적용되어 방풍 기능이 우수합니다.",
+      "brand": {
+        "name": "아이더"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 174460,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-12T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756041",
+        "label": "구매하러 가기"
+      },
+      "howTo": ["링크를 통해 상품 페이지로 이동하여 구매"],
+      "caution": ["블랙 색상은 100 사이즈만 재고가 남아있으며 조기 품절될 수 있습니다."],
+      "tags": ["지마켓", "아이더", "구스다운", "패딩", "다운자켓", "윈드스토퍼"],
+      "source": {
+        "name": "뽐뿌 뽐뿌게시판",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756041",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "method": "llm",
+        "confidence": 0.9
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-12T10:52:48.132Z"
       }
     },
     {
@@ -2703,6 +2850,49 @@
       }
     },
     {
+      "id": "dl_ruliweb-market_37bb4f49ac782360",
+      "slug": "ruliweb-market-board-read-94270f80",
+      "title": "카카오 하겐다즈 파인트 3통 무료배송",
+      "summary": "카카오에서 하겐다즈 파인트 3통을 25,550원 무료배송(개당 약 8,520원)에 구매할 수 있습니다.",
+      "description": "카카오에서 하겐다즈 파인트 3통을 25,550원에 무료배송으로 판매합니다. 1통당 약 8,520원 꼴입니다.",
+      "brand": {
+        "name": "하겐다즈"
+      },
+      "category": "food",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 25550,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-12T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/109810",
+        "label": "핫딜 확인하기"
+      },
+      "howTo": ["카카오 판매 페이지에 접속하여 하겐다즈 파인트 3통을 구매합니다."],
+      "caution": ["신규 맛의 경우 기본 용량보다 적을 수 있습니다."],
+      "tags": ["하겐다즈", "파인트", "아이스크림", "카카오", "카카오쇼핑", "핫딜", "무료배송"],
+      "source": {
+        "name": "루리웹 예판·핫딜",
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/109810",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "method": "llm",
+        "confidence": 0.9
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-12T10:52:48.132Z"
+      }
+    },
+    {
       "id": "dl_ruliweb-market_41e6dfc614140660",
       "slug": "ruliweb-market-board-read-df469011",
       "title": "오늘의집 삼겹살칩 60g 16봉 토스페이결제 특가",
@@ -2926,6 +3116,58 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-09-01T15:23:37.310Z"
+      }
+    },
+    {
+      "id": "dl_ruliweb-market_b99c761448d98d65",
+      "slug": "ruliweb-market-board-read-c7f3cd59",
+      "title": "지마켓 로지텍 WAVE KEYS FOR MAC 무선 키보드 47,880원",
+      "summary": "로지텍 WAVE KEYS FOR MAC 인체공학 무선 키보드를 47,880원에 판매합니다.",
+      "description": "맥 맞춤 배열로 제작되었으며 쿠션 손목 받침대와 각도 조절 기능이 있는 로지텍 무선 인체공학 키보드입니다.",
+      "brand": {
+        "name": "로지텍"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 47880,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-12T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/109811",
+        "label": "핫딜 확인하기"
+      },
+      "howTo": ["지마켓 해당 상품 페이지로 이동하여 구매"],
+      "caution": ["가격 변동 및 재고 소진 시 조기 종료될 수 있습니다."],
+      "tags": [
+        "로지텍",
+        "웨이브키",
+        "WAVEKEYS",
+        "무선키보드",
+        "인체공학키보드",
+        "맥용키보드",
+        "지마켓",
+        "핫딜"
+      ],
+      "source": {
+        "name": "루리웹 예판·핫딜",
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/109811",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "method": "llm",
+        "confidence": 0.8
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-12T10:52:48.132Z"
       }
     },
     {
@@ -3174,58 +3416,57 @@
       }
     },
     {
-      "id": "dl_steam-specials_467455dbbe282cd2",
-      "slug": "steam-specials-app-red-dead-redemption-2-9123fc17",
-      "title": "Red Dead Redemption 2 75% 할인",
-      "summary": "Steam에서 Red Dead Redemption 2를 정상가 73,000원에서 75% 할인된 18,250원에 구매할 수 있습니다.",
-      "description": "Steam 특별 할인으로 Red Dead Redemption 2를 75% 할인된 18,250원에 판매합니다.",
+      "id": "dl_steam-specials_5337d3de58c7a28c",
+      "slug": "steam-specials-app-astroneer-c3972f5e",
+      "title": "ASTRONEER 90% 할인",
+      "summary": "스팀에서 ASTRONEER를 90% 할인된 3,200원에 판매합니다.",
+      "description": "정상 가격 32,000원에서 90% 할인된 3,200원에 구매할 수 있습니다.",
       "brand": {
-        "name": "Steam"
+        "name": "스팀"
       },
       "category": "culture",
       "dealType": "discount",
       "difficulty": "easy",
       "price": {
-        "original": 73000,
-        "final": 18250,
+        "original": 32000,
+        "final": 3200,
         "currency": "KRW"
       },
       "limit": {
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-05T00:00:00+09:00",
+        "startAt": "2026-12-12T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
       "benefit": {
-        "amount": 54750,
+        "amount": 28800,
         "isMax": false
       },
       "link": {
-        "url": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/?snr=1_7_7_2300_150_2",
-        "label": "Steam에서 보기"
+        "url": "https://store.steampowered.com/app/361420/ASTRONEER/?snr=1_7_7_2300_150_3",
+        "label": "스팀에서 보기"
       },
-      "howTo": ["Steam 해당 상품 페이지 접속", "장바구니에 담기 구매 클릭 후 결제 진행"],
-      "tags": ["Steam", "스팀", "게임", "레드데드리뎀션2", "RDR2", "할인", "게임할인"],
+      "howTo": ["상세 페이지에 접속하여 할인 가격 확인 후 구매"],
+      "tags": ["스팀", "게임", "할인", "ASTRONEER", "PC게임"],
       "source": {
         "name": "Steam 특별 할인",
-        "url": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/?snr=1_7_7_2300_150_2",
-        "collectedAt": "2026-12-05T02:45:34.251Z",
+        "url": "https://store.steampowered.com/app/361420/ASTRONEER/?snr=1_7_7_2300_150_3",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-05T02:45:34.251Z"
+        "updatedAt": "2026-12-12T10:52:48.132Z"
       }
     },
     {
       "id": "dl_steam-specials_aed79483bbf0497d",
       "slug": "steam-specials-app-grand-theft-auto-v-6c657977",
-      "title": "Grand Theft Auto V 인핸스드 50% 할인",
-      "summary": "스팀에서 Grand Theft Auto V 인핸스드를 50% 할인된 18,390원에 판매합니다.",
-      "description": "Grand Theft Auto V 인핸스드를 정상가 36,790원에서 50% 할인된 18,390원에 구매할 수 있는 할인 이벤트입니다.",
+      "title": "Steam Grand Theft Auto V 인핸스드 50% 할인",
+      "summary": "Grand Theft Auto V 인핸스드를 정가 36,790원에서 50% 할인된 18,390원에 판매합니다.",
       "brand": {
         "name": "Steam"
       },
@@ -3241,7 +3482,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-10T00:00:00+09:00",
+        "startAt": "2026-12-12T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -3251,20 +3492,20 @@
       },
       "link": {
         "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_%EC%9D%B8%ED%95%B8%EC%8A%A4%EB%93%9C/?snr=1_7_7_2300_150_2",
-        "label": "Steam에서 보기"
+        "label": "Steam에서 확인하기"
       },
-      "howTo": ["Steam 제품 페이지에서 상품 구매"],
-      "tags": ["Steam", "스팀", "GTA5", "게임할인", "GTA"],
+      "howTo": ["Steam 상점 페이지에 접속하여 할인 가격으로 구매합니다."],
+      "tags": ["스팀", "Steam", "GTA5", "PC게임", "게임할인", "특가"],
       "source": {
         "name": "Steam 특별 할인",
         "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_%EC%9D%B8%ED%95%B8%EC%8A%A4%EB%93%9C/?snr=1_7_7_2300_150_2",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
+        "collectedAt": "2026-12-12T10:52:48.132Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 0.85
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
+        "updatedAt": "2026-12-12T10:52:48.132Z"
       }
     },
     {
