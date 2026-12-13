@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-12T10:52:48.132Z",
+  "generatedAt": "2026-12-13T08:59:17.894Z",
   "deals": [
     {
       "id": "dl_ajd-card-event_8f352758faf3037b",
@@ -114,11 +114,11 @@
     {
       "id": "dl_clien-jirum_2568db4e85a0efdb",
       "slug": "clien-jirum-board-jirum-d97502b3",
-      "title": "[안드로이드] Pixa Studio 사진 편집 앱 일시 무료 배포",
-      "summary": "정가 7,999원의 안드로이드 사진 편집 앱 Pixa Studio를 12월 19일까지 무료로 내려받을 수 있습니다.",
-      "description": "구글 플레이스토어에서 평소 7,999원에 판매되던 사진 편집 앱 'Pixa Studio'가 12월 19일까지 한시적으로 무료 배포됩니다.",
+      "title": "[Android] 사진 편집 앱 Pixa Studio 일시 무료 배포",
+      "summary": "정가 7,999원의 안드로이드 사진 편집 앱 Pixa Studio가 12월 19일까지 무료로 배포됩니다.",
+      "description": "평소 7,999원에 판매되는 안드로이드 사진 편집 앱 Pixa Studio를 12월 19일까지 구글 플레이스토어에서 무료로 다운로드할 수 있습니다.",
       "brand": {
-        "name": "구글 플레이스토어"
+        "name": "Pixa Studio"
       },
       "category": "app",
       "dealType": "free",
@@ -141,32 +141,24 @@
       },
       "link": {
         "url": "https://play.google.com/store/apps/details?id=com.sbg.pixastudio",
-        "label": "플레이스토어 바로가기"
+        "label": "구글 플레이스토어"
       },
       "howTo": [
-        "제공된 구글 플레이스토어 링크에 접속합니다.",
-        "앱 설치 또는 라이브러리에 추가를 눌러 다운로드합니다."
+        "구글 플레이스토어 링크에 접속합니다.",
+        "Pixa Studio 앱을 무료로 다운로드 및 설치합니다."
       ],
-      "caution": ["무료 배포 기간(12월 19일)이 지나면 정상 가격으로 전환됩니다."],
-      "tags": [
-        "안드로이드",
-        "무료앱",
-        "PixaStudio",
-        "구글플레이",
-        "사진편집",
-        "일시무료",
-        "앱테크"
-      ],
+      "caution": ["12월 19일까지 한시적으로 무료 배포되며 이후 유료로 전환될 수 있습니다."],
+      "tags": ["PixaStudio", "안드로이드", "구글플레이", "사진편집", "일시무료", "앱무료"],
       "source": {
         "name": "클리앙 알뜰구매",
         "url": "https://www.clien.net/service/board/jirum/19306675",
-        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-12T10:52:48.132Z"
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
@@ -224,55 +216,11 @@
       }
     },
     {
-      "id": "dl_clien-jirum_82ce861c009ddc25",
-      "slug": "clien-jirum-board-jirum-5bd6a692",
-      "title": "[WearOS] Futuristic Dashboard 워치 페이스 일시 무료 배포",
-      "summary": "유료 WearOS 워치 페이스인 Futuristic Dashboard가 12월 6일 오전 9시까지 무료 배포됩니다.",
-      "brand": {
-        "name": "구글 플레이스토어"
-      },
-      "category": "app",
-      "dealType": "free",
-      "difficulty": "easy",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-05T00:00:00+09:00",
-        "endAt": "2026-12-06T09:00:00+09:00"
-      },
-      "link": {
-        "url": "https://play.google.com/store/apps/details?id=com.zaheer.futuristicdashboardwatchface",
-        "label": "구글 플레이스토어로 이동"
-      },
-      "howTo": [
-        "구글 플레이스토어 링크로 접속",
-        "WearOS 기기 또는 스마트폰에서 무료 다운로드 진행"
-      ],
-      "caution": ["프로모션 종료 후에는 정상 유료 가격으로 전환됩니다."],
-      "tags": ["WearOS", "워치페이스", "스마트워치", "구글플레이", "일시무료", "앱할인"],
-      "source": {
-        "name": "클리앙 알뜰구매",
-        "url": "https://www.clien.net/service/board/jirum/19302792",
-        "collectedAt": "2026-12-05T02:45:34.251Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-05T02:45:34.251Z"
-      }
-    },
-    {
       "id": "dl_clien-jirum_92c7355f74e8dedf",
       "slug": "clien-jirum-board-jirum-4c3ba49b",
-      "title": "336: 금연·전자담배 끊기 평생 이용권 인앱 결제 일시 무료",
-      "summary": "평소 19유로 상당의 금연 앱 '336' 평생 이용권(IAP)을 한시적으로 0원에 무료 제공합니다.",
-      "description": "평소 19유로에 판매되는 금연 앱 '336: 금연·전자담배 끊기'의 평생 이용권 인앱 결제가 한시적으로 무료로 배포 중입니다. 앱 설치 후 설정에서 전체 이용권 구매 시 ₩0 결제를 확인하고 참여할 수 있습니다.",
+      "title": "336 금연·전자담배 끊기 앱 평생 전체 이용권 일시 무료",
+      "summary": "평소 19유로 상당의 336 금연 앱 평생 전체 이용권을 한시적으로 0원에 인앱 구매할 수 있습니다.",
+      "description": "금연 및 전자담배 끊기 앱 '336'의 평생 전체 이용권(정가 19유로)이 한시적으로 무료 배포 중입니다. 앱 설치 후 설정 메뉴에서 전체 이용권을 0원에 결제할 수 있습니다.",
       "brand": {
         "name": "336"
       },
@@ -293,28 +241,26 @@
       },
       "link": {
         "url": "https://apps.apple.com/kr/app/336-%EA%B8%88%EC%97%B0-%EC%A0%84%EC%9E%90%EB%8B%B4%EB%B0%B0-%EB%81%8A%EA%B8%B0-14%EC%9D%BC-%EB%8B%88%EC%BD%94%ED%8B%B4-%EB%94%94%ED%86%A1%EC%8A%A4/id6762017677",
-        "label": "앱스토어 바로가기"
+        "label": "iOS 앱스토어 바로가기"
       },
       "howTo": [
-        "앱 설치 및 실행 후 초기 설문 진행",
-        "메인 화면 우측 하단 설정 선택",
-        "'전체 이용권 구매' 메뉴 클릭",
-        "'전체 이용권 구매 - ₩0' 표시 확인 후 인앱 결제 진행"
+        "스토어(iOS/Android)에서 336 앱을 다운로드하여 실행합니다.",
+        "초기 설문에 응답한 후 메인 화면으로 이동합니다.",
+        "우측 하단 [설정] > [전체 이용권 구매] 메뉴로 들어갑니다.",
+        "'전체 이용권 구매 - ₩0' 버튼을 눌러 인앱 구매를 완료합니다."
       ],
-      "caution": [
-        "기간 한정 혜택이므로 결제창에서 최종 결제 금액이 ₩0(무료)인지 반드시 확인 후 진행하세요."
-      ],
-      "tags": ["금연", "전자담배", "일시무료", "인앱결제", "앱스토어", "구글플레이", "336"],
+      "caution": ["한시적 무료 프로모션이므로 결제창에서 금액이 ₩0인지 반드시 확인 후 진행하세요."],
+      "tags": ["336", "금연", "인앱구매", "일시무료", "iOS", "안드로이드", "앱테크"],
       "source": {
         "name": "클리앙 알뜰구매",
         "url": "https://www.clien.net/service/board/jirum/19306477",
-        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-12T10:52:48.132Z"
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
@@ -645,6 +591,51 @@
       }
     },
     {
+      "id": "dl_culture-portal-free_5dfa7cd628c1a1d0",
+      "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-69207d6f",
+      "title": "대전시립미술관 열린수장고 상설전 《DMA 소장품 하이라이트 2026》 무료 관람",
+      "summary": "대전시립미술관 열린수장고 상설전 《DMA 소장품 하이라이트 2026》을 무료로 관람할 수 있습니다.",
+      "description": "대전시립미술관에서 진행되는 열린수장고 상설전 《DMA 소장품 하이라이트 2026》 무료 관람 안내입니다. 관람시간은 10:00부터 19:00까지(매월 마지막 수요일 21:00까지)이며, 관람 종료 30분 전까지 입장 가능합니다.",
+      "brand": {
+        "name": "대전시립미술관"
+      },
+      "category": "culture",
+      "dealType": "free",
+      "difficulty": "easy",
+      "price": {
+        "final": 0,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-03-03T00:00:00+09:00",
+        "endAt": "2026-12-13T23:59:59+09:00"
+      },
+      "link": {
+        "url": "https://www.daejeon.go.kr/dma/index.do",
+        "label": "홈페이지 방문"
+      },
+      "howTo": ["대전시립미술관 방문 후 무료 관람"],
+      "caution": [
+        "매월 마지막 수요일은 21:00까지 연장 운영됩니다.",
+        "관람시간 종료 30분 전까지 입장해야 합니다."
+      ],
+      "tags": ["대전시립미술관", "무료전시", "상설전시", "미술관", "문화정보", "전시회"],
+      "source": {
+        "name": "문화포털 문화정보",
+        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=369846&menuNo=200010&pageIndex=1",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-13T08:59:17.894Z"
+      }
+    },
+    {
       "id": "dl_culture-portal-free_8ea79800b09397b7",
       "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-76a46e07",
       "title": "국립전주박물관 '짓고 쓰다 - 건축과 기록' 무료 전시 관람",
@@ -691,47 +682,6 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-07T02:14:18.243Z"
-      }
-    },
-    {
-      "id": "dl_culture-portal-free_ab740b13d4f53288",
-      "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-7c3ded37",
-      "title": "갤러리바톤 유이치 히라코: POSTFOREST 무료 전시",
-      "summary": "서울 갤러리바톤에서 개최되는 유이치 히라코 개인전을 무료로 관람할 수 있습니다.",
-      "brand": {
-        "name": "갤러리바톤"
-      },
-      "category": "culture",
-      "dealType": "free",
-      "difficulty": "easy",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-10-22T00:00:00+09:00",
-        "endAt": "2026-12-05T23:59:59+09:00"
-      },
-      "link": {
-        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=405785&menuNo=200010&pageIndex=1",
-        "label": "문화포털 바로가기"
-      },
-      "howTo": ["전시장(서울 용산구 독서당로 116 태석빌딩 갤러리바톤) 방문", "무료 관람 진행"],
-      "caution": ["공연 및 전시 일정은 운영사에 따라 변경될 수 있으니 사전 확인을 권장합니다."],
-      "tags": ["갤러리바톤", "유이치히라코", "전시", "무료전시", "문화포털", "서울전시"],
-      "source": {
-        "name": "문화포털 문화정보",
-        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=405785&menuNo=200010&pageIndex=1",
-        "collectedAt": "2026-12-05T02:45:34.251Z",
-        "method": "llm",
-        "confidence": 0.92
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-05T02:45:34.251Z"
       }
     },
     {
@@ -1035,6 +985,47 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-11T10:46:55.489Z"
+      }
+    },
+    {
+      "id": "dl_dealbada-hotdeal_afe63987ac21cf1d",
+      "slug": "dealbada-hotdeal-bbs-board-php-77a3d104",
+      "title": "[카카오] 도무스 에어글라스 오븐 올인원세트",
+      "summary": "도무스 에어글라스 오븐 올인원세트(2.5L + 4L 유리볼 포함) 특가 판매",
+      "description": "도무스 에어글라스 오븐 올인원세트 구성 특가 판매입니다. 전용 글라스 2.5L, 4L 용량 및 뚜껑이 포함되어 있습니다.",
+      "brand": {
+        "name": "도무스"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 59800,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-13T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573313&page=1"
+      },
+      "howTo": ["판매 페이지 접속 후 구매"],
+      "tags": ["도무스", "에어프라이어", "글라스오븐", "카카오쇼핑", "올인원세트"],
+      "source": {
+        "name": "딜바다 국내핫딜",
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573313&page=1",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
+        "method": "llm",
+        "confidence": 0.85
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
@@ -1360,8 +1351,9 @@
     {
       "id": "dl_ggcf-culture_a688d6862f6024bd",
       "slug": "ggcf-culture-view-6b1bc06e85a3b159495ad530-f6d5f57e",
-      "title": "경기유기농문화체험센터 풀과 짚 다시 계절을 엮다 무료 교육",
-      "summary": "경기유기농문화체험센터에서 진행되는 '풀과 짚 다시 계절을 엮다' 교육을 무료로 참여할 수 있습니다.",
+      "title": "경기유기농문화체험센터 '풀과 짚 다시 계절을 엮다' 무료 교육 프로그램",
+      "summary": "경기유기농문화체험센터에서 매주 금요일과 토요일에 진행하는 '풀과 짚 다시 계절을 엮다' 교육에 무료로 참여할 수 있습니다.",
+      "description": "경기유기농문화체험센터에서 진행되는 무료 교육 프로그램입니다. 2026년 12월 18일부터 2027년 1월 30일까지 매주 금요일과 토요일 14:00~16:00에 운영됩니다.",
       "brand": {
         "name": "경기유기농문화체험센터"
       },
@@ -1381,21 +1373,24 @@
       },
       "link": {
         "url": "https://ggc.ggcf.kr/cultureEvents/view/6b1bc06e85a3b159495ad530",
-        "label": "상세보기"
+        "label": "행사 상세 보기"
       },
-      "howTo": ["경기유기농문화체험센터 방문 및 참여"],
-      "caution": ["금요일 및 토요일 14:00~16:00에 진행됩니다."],
-      "tags": ["경기유기농문화체험센터", "경기문화재단", "무료체험", "무료교육", "문화행사"],
+      "howTo": [
+        "경기유기농문화체험센터 상세 페이지 확인",
+        "매주 금요일 또는 토요일 14:00~16:00 프로그램 참여"
+      ],
+      "caution": ["운영 시간은 매주 금요일, 토요일 14:00~16:00입니다."],
+      "tags": ["경기유기농문화체험센터", "경기문화재단", "무료교육", "문화행사", "체험프로그램"],
       "source": {
         "name": "경기문화재단 문화행사",
         "url": "https://ggc.ggcf.kr/cultureEvents/view/6b1bc06e85a3b159495ad530",
-        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
         "method": "llm",
         "confidence": 0.9
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-12T10:52:48.132Z"
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
@@ -1589,17 +1584,16 @@
     {
       "id": "dl_hana-event_27241feaa904ca3d",
       "slug": "hana-event-event01-1529866-152465-jsp-b0fc4466",
-      "title": "하나은행 x 업비트 배달의민족 1만원권 증정 이벤트",
-      "summary": "업비트 신규 가입 및 KYC 완료 시 배달의민족 1만원권 100% 증정",
-      "description": "하나은행과 업비트가 함께 진행하는 제휴 프로모션으로, 이벤트 기간 내 생애 최초 업비트 신규 가입 및 고객확인(KYC) 완료 시 배달의민족 상품권 1만원권을 지급합니다.",
+      "title": "하나은행 X 업비트 신규 가입 시 배달의민족 1만원권 전원 증정",
+      "summary": "업비트 생애 최초 신규 가입 및 고객확인(KYC) 완료 시 배달의민족 1만원 상품권 증정",
+      "description": "하나은행과 업비트의 제휴 이벤트로, 업비트에 최초 신규 가입하고 KYC(고객확인) 절차를 완료한 만 19세 이상 고객 전원에게 배달의민족 상품권 1만원권을 업비트 바우처로 증정합니다.",
       "brand": {
         "name": "하나은행"
       },
       "category": "finance",
-      "dealType": "free",
+      "dealType": "coupon",
       "difficulty": "normal",
       "price": {
-        "original": 10000,
         "final": 0,
         "currency": "KRW"
       },
@@ -1620,35 +1614,26 @@
         "label": "이벤트 참여하기"
       },
       "howTo": [
-        "하나은행 이벤트 페이지에서 참여하기 버튼 누르기",
-        "업비트 신규가입 및 KYC(고객확인) 완료하기",
-        "업비트 앱 로그인 후 이벤트 페이지 하단 '이벤트 참여하기' 누르기"
+        "하나은행 이벤트 페이지에서 [이벤트 참여하기] 버튼 클릭",
+        "업비트 이벤트 페이지 확인 후 업비트 신규 가입 및 KYC(고객확인) 완료",
+        "업비트 앱 로그인 후 이벤트 페이지 하단 '이벤트 참여하기' 클릭"
       ],
       "caution": [
-        "업비트 가입 이력이 없는 만 19세 이상 내국인 개인 회원만 참여 가능",
-        "업비트에서 진행 중인 다른 신규 가입 이벤트와 중복 참여 불가",
-        "이벤트 종료 후 2주 이내 업비트 바우처로 지급"
+        "업비트 가입 이력이 없는 만 19세 이상 내국인 개인 회원 대상입니다.",
+        "이벤트 종료 후 2주 이내 업비트 바우처로 지급됩니다(1인 1회).",
+        "업비트에서 진행 중인 다른 신규 가입 이벤트와 중복 참여가 불가합니다."
       ],
-      "tags": [
-        "하나은행",
-        "업비트",
-        "배달의민족",
-        "상품권",
-        "신규가입",
-        "앱테크",
-        "이벤트",
-        "캐시백"
-      ],
+      "tags": ["하나은행", "업비트", "배달의민족", "신규가입", "상품권", "1만원", "바우처"],
       "source": {
         "name": "하나은행 이벤트",
         "url": "https://m.kebhana.com/cont/event/new/event01/1529866_152465.jsp",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 0.85
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
@@ -2050,9 +2035,9 @@
     {
       "id": "dl_kakamuka-nearexpiry_a96db1974bc045de",
       "slug": "kakamuka-nearexpiry-category-display-ea87b07c",
-      "title": "롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g",
-      "summary": "소비자가 3,500원에서 63% 할인된 1,300원에 판매 (소비기한 2026년 12월 28일)",
-      "description": "까까무카에서 롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g(소비기한 2026-12-28)을 3,500원에서 1,300원으로 할인 판매합니다.",
+      "title": "롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g (소비기한 임박)",
+      "summary": "소비기한 임박 롯데 짱셔요 스위티 자몽 151g을 정가 3,500원에서 할인된 1,300원에 판매합니다.",
+      "description": "까까무카에서 진행하는 소비기한 임박 세일 상품입니다. 소비자가 3,500원인 롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g을 1,300원에 판매합니다. (소비기한: 2026년 12월 28일)",
       "brand": {
         "name": "롯데"
       },
@@ -2068,7 +2053,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-12T00:00:00+09:00",
+        "startAt": "2026-12-13T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -2078,24 +2063,21 @@
       },
       "link": {
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EB%A1%AF%EB%8D%B0-%EC%A7%B1%EC%85%94%EC%9A%94-%EC%8B%A0%EB%A7%9B-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%8C%A9-%EC%8A%A4%EC%9C%84%ED%8B%B0-%EC%9E%90%EB%AA%BD-151g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261228/15868/category/28/display/1/",
-        "label": "구매하러 가기"
+        "label": "구매하기"
       },
-      "howTo": ["페이지에 접속하여 상품을 구매합니다."],
-      "caution": [
-        "소비기한이 2026년 12월 28일까지인 임박 상품입니다.",
-        "재고 소진 시 가격이 변동되거나 조기 종료될 수 있습니다."
-      ],
-      "tags": ["롯데", "짱셔요", "젤리", "간식", "임박특가", "까까무카", "할인"],
+      "howTo": ["판매 페이지 접속 후 상품을 주문합니다."],
+      "caution": ["소비기한이 2026년 12월 28일까지인 임박 상품입니다."],
+      "tags": ["롯데", "짱셔요", "스위티자몽", "간식", "소비기한임박", "까까무카", "할인"],
       "source": {
         "name": "까까무카 소비기한 임박",
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EB%A1%AF%EB%8D%B0-%EC%A7%B1%EC%85%94%EC%9A%94-%EC%8B%A0%EB%A7%9B-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%8C%A9-%EC%8A%A4%EC%9C%84%ED%8B%B0-%EC%9E%90%EB%AA%BD-151g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261228/15868/category/28/display/1/",
-        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-12T10:52:48.132Z"
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
@@ -2147,9 +2129,8 @@
     {
       "id": "dl_megagtv-refurb_d170a039d426fa62",
       "slug": "megagtv-refurb-product-detail-html-c7ae3f37",
-      "title": "삼성 50인치 4K UHD 스마트TV (50TU7000)",
-      "summary": "소비자가 118만 원에서 약 49% 할인된 60만 원에 판매",
-      "description": "삼성 50인치 4K UHD 스마트TV(50TU7000) 스탠드/벽걸이 설치 가능 모델 할인 판매. 소비자가 1,180,000원에서 600,000원으로 할인 중입니다.",
+      "title": "삼성 50인치 4K UHD 스마트 TV 50TU7000",
+      "summary": "소비자가 118만원 상당의 삼성 50인치 4K UHD 스마트 TV를 60만원에 판매합니다.",
       "brand": {
         "name": "삼성전자"
       },
@@ -2165,7 +2146,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-12T00:00:00+09:00",
+        "startAt": "2026-12-13T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -2175,20 +2156,20 @@
       },
       "link": {
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
-        "label": "구매하러 가기"
+        "label": "구매하기"
       },
-      "howTo": ["판매 페이지 접속 후 옵션 선택 및 결제 진행"],
-      "tags": ["삼성TV", "스마트TV", "4KTV", "50인치TV", "메가몰", "가전할인"],
+      "howTo": ["링크 페이지에 접속하여 상품 옵션 확인 후 구매합니다."],
+      "tags": ["삼성TV", "스마트TV", "4KTV", "50인치TV", "리퍼TV", "메가몰"],
       "source": {
         "name": "메가몰 리퍼 TV",
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
-        "collectedAt": "2026-12-12T10:52:48.132Z",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
         "method": "llm",
-        "confidence": 0.9
+        "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-12T10:52:48.132Z"
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
@@ -2285,6 +2266,49 @@
       }
     },
     {
+      "id": "dl_ppomppu-hot_000f1119857ed91c",
+      "slug": "ppomppu-hot-zboard-view-php-9b1d7432",
+      "title": "[지마켓] 라이프먼트 메모리폼 매트리스 일반형 5cm 멀티싱글",
+      "summary": "라이프먼트 메모리폼 매트리스 일반형 5cm 멀티싱글(75x200cm)을 무료배송 46,920원에 판매합니다.",
+      "description": "밀도가 높아 탄탄하게 받쳐주는 매트리스입니다. 75x200cm 멀티싱글 기준 가격이며, 두께 및 사이즈 변경 시 추가금이 발생할 수 있습니다.",
+      "brand": {
+        "name": "라이프먼트"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 46920,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-13T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756163",
+        "label": "상세보기"
+      },
+      "howTo": ["링크를 통해 지마켓 상품 페이지로 이동 후 구매"],
+      "caution": ["사이즈나 두께 옵션 변경 시 추가 금액이 발생할 수 있습니다."],
+      "tags": ["지마켓", "라이프먼트", "매트리스", "메모리폼", "침구"],
+      "source": {
+        "name": "뽐뿌 뽐뿌게시판",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756163",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
+        "method": "llm",
+        "confidence": 0.9
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-13T08:59:17.894Z"
+      }
+    },
+    {
       "id": "dl_ppomppu-hot_2527c3553a4ec328",
       "slug": "ppomppu-hot-zboard-view-php-fea4b69a",
       "title": "[시월모바일] 평생 5G 통화기본 180GB+ 알뜰요금제 (월 27,830원)",
@@ -2321,51 +2345,6 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-11T10:46:55.489Z"
-      }
-    },
-    {
-      "id": "dl_ppomppu-hot_29715ac5d433853f",
-      "slug": "ppomppu-hot-zboard-view-php-651a4f39",
-      "title": "[올리브영] 아타가 스노우 선세럼 30ml 기획 (+선착순 퍼프 증정)",
-      "summary": "올영세일 오늘 마감, 아타가 스노우 선세럼 30ml 23,600원 무료배송 및 선착순 퍼프 증정",
-      "description": "올리브영 올영세일 아타가 스노우 선세럼 30ml 기획 상품 특가입니다. 선착순으로 퍼프가 함께 제공됩니다.",
-      "brand": {
-        "name": "올리브영"
-      },
-      "category": "beauty",
-      "dealType": "discount",
-      "difficulty": "easy",
-      "price": {
-        "final": 23600,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": true
-      },
-      "period": {
-        "startAt": "2026-12-05T00:00:00+09:00",
-        "endAt": "2026-12-05T23:59:59+09:00"
-      },
-      "link": {
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754232",
-        "label": "뽐뿌에서 보기"
-      },
-      "howTo": ["올리브영 행사 페이지 또는 앱에서 아타가 스노우 선세럼 30ml 기획 상품 구매"],
-      "caution": [
-        "선착순 증정 퍼프는 조기 소진될 수 있습니다.",
-        "올영세일 마지막 날로 당일 행사 종료 예정입니다."
-      ],
-      "tags": ["올리브영", "올영세일", "선세럼", "선크림", "아타가", "선착순증정", "화장품"],
-      "source": {
-        "name": "뽐뿌 뽐뿌게시판",
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754232",
-        "collectedAt": "2026-12-05T02:45:34.251Z",
-        "method": "llm",
-        "confidence": 0.85
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-05T02:45:34.251Z"
       }
     },
     {
@@ -2500,6 +2479,47 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-11-04T01:01:56.581Z"
+      }
+    },
+    {
+      "id": "dl_ppomppu-hot_5482df05c81c99f3",
+      "slug": "ppomppu-hot-zboard-view-php-1a81c5fd",
+      "title": "G마켓 5L 대용량 가열식 가습기 타임딜 특가",
+      "summary": "자동세척 기능 및 리모컨 포함 5L 가열식 가습기 자정까지 타임딜 51,970원 무료배송",
+      "brand": {
+        "name": "G마켓"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 51970,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-13T00:00:00+09:00",
+        "endAt": "2026-12-13T23:59:00+09:00"
+      },
+      "link": {
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756159",
+        "label": "구매하러 가기"
+      },
+      "howTo": ["G마켓 상품 페이지로 이동", "타임딜 적용가 51,970원에 구매 진행"],
+      "caution": ["자정까지 진행되는 타임딜 특가 상품입니다."],
+      "tags": ["G마켓", "가습기", "가열식가습기", "타임딜", "특가", "무료배송"],
+      "source": {
+        "name": "뽐뿌 뽐뿌게시판",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756159",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
+        "method": "llm",
+        "confidence": 0.9
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
@@ -2936,6 +2956,59 @@
       }
     },
     {
+      "id": "dl_ruliweb-market_49ce6795c3f61259",
+      "slug": "ruliweb-market-board-read-1df724f9",
+      "title": "쿠팡 HG 아류제우스 40% 할인",
+      "summary": "쿠팡에서 HG 아류제우스를 정가 144,000원에서 40% 할인된 86,500원에 판매합니다.",
+      "brand": {
+        "name": "쿠팡"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "original": 144000,
+        "final": 86500,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-13T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "benefit": {
+        "amount": 57500,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://www.coupang.com/vp/products/9531957384?itemId=28426605983&vendorItemId=95377540676",
+        "label": "쿠팡에서 구매하기"
+      },
+      "howTo": [
+        "링크를 통해 쿠팡 상품 페이지로 이동합니다.",
+        "할인가 86,500원을 확인하고 구매합니다."
+      ],
+      "caution": [
+        "포장 상태에 따라 박스 훼손이 있을 수 있습니다.",
+        "수령 후 구성품 누락이나 상태를 확인하는 것을 권장합니다."
+      ],
+      "tags": ["쿠팡", "HG", "아류제우스", "건프라", "프라모델", "할인", "핫딜"],
+      "source": {
+        "name": "루리웹 예판·핫딜",
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/109828",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-13T08:59:17.894Z"
+      }
+    },
+    {
       "id": "dl_ruliweb-market_4b5caad40403fadd",
       "slug": "ruliweb-market-board-read-984739b8",
       "title": "스팀 퀸즈 도메인 20% 할인",
@@ -2978,6 +3051,59 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-07T02:14:18.243Z"
+      }
+    },
+    {
+      "id": "dl_ruliweb-market_5a96a796049a49f4",
+      "slug": "ruliweb-market-board-read-ad7675e5",
+      "title": "[29CM] 닌텐도 스위치 포켓몬스터 Z-A 합본팩",
+      "summary": "29CM에서 포켓몬스터 Z-A 합본팩을 페이코 머니 결제 시 2천원 할인된 88,000원 무료배송으로 구매할 수 있습니다.",
+      "brand": {
+        "name": "29CM"
+      },
+      "category": "culture",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "original": 90000,
+        "final": 88000,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-13T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "benefit": {
+        "amount": 2000,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://29cm.onelink.me/1080201211/j0an1on5",
+        "label": "구매하러 가기"
+      },
+      "howTo": [
+        "구매 링크에 접속하여 29CM 상품 페이지로 이동합니다.",
+        "주문 결제 시 페이코 머니로 결제하여 2,000원 할인을 적용받습니다."
+      ],
+      "caution": [
+        "페이코 머니로 결제해야 88,000원에 구매 가능합니다.",
+        "재고 상황에 따라 조기 품절될 수 있습니다."
+      ],
+      "tags": ["29CM", "닌텐도스위치", "포켓몬스터", "포켓몬ZA", "합본팩", "페이코", "게임"],
+      "source": {
+        "name": "루리웹 예판·핫딜",
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/109839",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
+        "method": "llm",
+        "confidence": 0.92
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
@@ -3224,54 +3350,6 @@
       }
     },
     {
-      "id": "dl_seoul-culture-free_c94435bb66c51e53",
-      "slug": "seoul-culture-free-cultureevent-view-do-56f14e3f",
-      "title": "서울로봇인공지능과학관 미디어파사드 전시 서울라임: 로봇시티",
-      "summary": "서울로봇인공지능과학관에서 무료 미디어파사드 전시와 사전예약 체험을 즐겨보세요.",
-      "description": "서울로봇인공지능과학관 외벽을 가득 채우는 몰입형 미디어파사드 '서울라임: 로봇시티'를 밤하늘 아래에서 만나보세요. 로봇과 인간이 함께 공존하는 이야기를 담고 있으며, 직접 참여하는 사전예약 체험도 가능합니다.",
-      "brand": {
-        "name": "서울로봇인공지능과학관"
-      },
-      "category": "culture",
-      "dealType": "free",
-      "difficulty": "normal",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-08-28T00:00:00+09:00",
-        "endAt": "2026-12-05T23:59:59+09:00"
-      },
-      "link": {
-        "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159385&menuNo=200008",
-        "label": "상세보기"
-      },
-      "howTo": [
-        "미디어파사드: 서울로봇인공지능과학관 정문 외관에서 자유롭게 관람",
-        "사전예약 체험: 티켓링크를 통해 사전 예약 후 과학관 1층 로봇·AI정원 입장 (9월 1일 예약 오픈)"
-      ],
-      "caution": [
-        "과학관 휴관일(매주 월요일) 제외",
-        "사전예약 체험은 회차별 25명 내외로 제한되며, 예약자에 한해 과학관 내부 입장 가능"
-      ],
-      "tags": ["전시", "미디어아트", "로봇", "AI", "과학관", "무료", "서울", "문화"],
-      "source": {
-        "name": "서울문화포털 문화행사",
-        "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159385&menuNo=200008",
-        "collectedAt": "2026-09-07T08:56:22.401Z",
-        "method": "llm",
-        "confidence": 0.9
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-09-07T08:56:22.401Z"
-      }
-    },
-    {
       "id": "dl_steam-specials_30ae4dddd92a81bb",
       "slug": "steam-specials-app-dead-by-daylight-f4b1d1c7",
       "title": "Steam Dead by Daylight 60% 할인",
@@ -3416,6 +3494,54 @@
       }
     },
     {
+      "id": "dl_steam-specials_4ebd082604a0dd3c",
+      "slug": "steam-specials-app-grand-theft-auto-v-67d841d5",
+      "title": "Steam Grand Theft Auto V 인핸스드 50% 할인",
+      "summary": "Steam에서 Grand Theft Auto V 인핸스드를 50% 할인된 18,390원에 판매합니다.",
+      "description": "Grand Theft Auto V 인핸스드 에디션을 정상가 36,790원에서 50% 할인된 18,390원에 구매할 수 있습니다.",
+      "brand": {
+        "name": "Steam"
+      },
+      "category": "culture",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "original": 36790,
+        "final": 18390,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-13T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "benefit": {
+        "amount": 18400,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_%EC%9D%B8%ED%95%B8%EC%8A%A4%EB%93%9C/?snr=1_7_7_2300_150_1",
+        "label": "스팀에서 확인하기"
+      },
+      "howTo": ["Steam 제품 페이지에 접속", "장바구니에 담은 후 결제 진행"],
+      "caution": ["할인 종료 시점이 명시되지 않아 조기 종료될 수 있습니다."],
+      "tags": ["스팀", "GTA5", "GTAV", "PC게임", "할인"],
+      "source": {
+        "name": "Steam 특별 할인",
+        "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_%EC%9D%B8%ED%95%B8%EC%8A%A4%EB%93%9C/?snr=1_7_7_2300_150_1",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
+        "method": "llm",
+        "confidence": 0.85
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-13T08:59:17.894Z"
+      }
+    },
+    {
       "id": "dl_steam-specials_5337d3de58c7a28c",
       "slug": "steam-specials-app-astroneer-c3972f5e",
       "title": "ASTRONEER 90% 할인",
@@ -3460,6 +3586,54 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-12T10:52:48.132Z"
+      }
+    },
+    {
+      "id": "dl_steam-specials_6118cdea56131f53",
+      "slug": "steam-specials-app-astroneer-7a9fbf45",
+      "title": "ASTRONEER 90% 특별 할인",
+      "summary": "스팀에서 오픈월드 우주 탐사 게임 ASTRONEER를 90% 할인된 3,200원에 판매합니다.",
+      "description": "스팀(Steam)에서 ASTRONEER를 정가 32,000원에서 90% 할인된 3,200원에 구매할 수 있는 특별 할인 행사입니다.",
+      "brand": {
+        "name": "스팀"
+      },
+      "category": "culture",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "original": 32000,
+        "final": 3200,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-13T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "benefit": {
+        "amount": 28800,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://store.steampowered.com/app/361420/ASTRONEER/?snr=1_7_7_2300_150_2",
+        "label": "스팀 스토어로 이동"
+      },
+      "howTo": ["스팀 스토어 페이지에 접속합니다.", "상품을 장바구니에 담고 결제를 진행합니다."],
+      "caution": ["할인 기간이 명시되지 않아 예고 없이 종료될 수 있습니다."],
+      "tags": ["스팀", "게임", "아스트로니어", "ASTRONEER", "PC게임", "특가", "할인"],
+      "source": {
+        "name": "Steam 특별 할인",
+        "url": "https://store.steampowered.com/app/361420/ASTRONEER/?snr=1_7_7_2300_150_2",
+        "collectedAt": "2026-12-13T08:59:17.894Z",
+        "method": "llm",
+        "confidence": 0.9
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-13T08:59:17.894Z"
       }
     },
     {
