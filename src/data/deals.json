@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-15T15:14:58.488Z",
+  "generatedAt": "2026-12-17T01:41:32.769Z",
   "deals": [
     {
       "id": "dl_ajd-card-event_8f352758faf3037b",
@@ -156,6 +156,51 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-15T15:14:58.488Z"
+      }
+    },
+    {
+      "id": "dl_clien-jirum_73b8e5e5003b7b64",
+      "slug": "clien-jirum-board-jirum-55a305d4",
+      "title": "[WearOS] SamWatch AD U 2024 스마트워치 페이스 일시 무료 배포",
+      "summary": "SamWatch의 유료 WearOS 워치 페이스 'AD U 2024'가 한시적으로 무료 배포됩니다.",
+      "description": "구글 플레이 스토어에서 유료로 판매되던 WearOS 스마트워치 페이스 'SamWatch AD U 2024'가 무료로 배포됩니다.",
+      "brand": {
+        "name": "SamWatch"
+      },
+      "category": "app",
+      "dealType": "free",
+      "difficulty": "easy",
+      "price": {
+        "final": 0,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-16T00:00:00+09:00",
+        "endAt": "2026-12-17T09:00:00+09:00"
+      },
+      "link": {
+        "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_u_2024",
+        "label": "구글 플레이 스토어"
+      },
+      "howTo": [
+        "구글 플레이 스토어 링크 접속",
+        "'SamWatch AD U 2024' 워치 페이스 설치 및 다운로드"
+      ],
+      "caution": ["기간 한정 무료 배포로, 지정된 시간 이후에는 유료로 전환됩니다."],
+      "tags": ["WearOS", "워치페이스", "SamWatch", "무료", "앱테크", "구글플레이"],
+      "source": {
+        "name": "클리앙 알뜰구매",
+        "url": "https://www.clien.net/service/board/jirum/19309018",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-17T01:41:32.769Z"
       }
     },
     {
@@ -348,48 +393,6 @@
       }
     },
     {
-      "id": "dl_clien-jirum_da9a633311dfda52",
-      "slug": "clien-jirum-board-jirum-6457eb2a",
-      "title": "WearOS 워치 페이스 외 여러 종 일시 무료",
-      "summary": "SamWatch Simple Zeta 2024 등 WearOS 유료 워치 페이스 한시적 무료 배포",
-      "description": "유료 워치 페이스가 내일 오전 9시까지 한시적으로 무료배포 중입니다. 본문에 링크된 구글 플레이스토어에서 무료로 다운로드할 수 있습니다.",
-      "brand": {
-        "name": "Google Play"
-      },
-      "category": "shopping",
-      "dealType": "free",
-      "difficulty": "easy",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-10T00:00:00+09:00",
-        "endAt": "2026-12-10T09:00:00+09:00"
-      },
-      "link": {
-        "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_simple_zeta_2024",
-        "label": "구글 플레이스토어 바로가기"
-      },
-      "howTo": ["링크에 접속하여 WearOS 워치 페이스 무료 다운로드"],
-      "caution": ["무료 배포 기간 내에 다운로드해야 합니다."],
-      "tags": ["WearOS", "워치페이스", "무료앱", "구글플레이", "앱할인"],
-      "source": {
-        "name": "클리앙 알뜰구매",
-        "url": "https://www.clien.net/service/board/jirum/19304583",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
-        "method": "llm",
-        "confidence": 0.9
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
-      }
-    },
-    {
       "id": "dl_clien-jirum_e8f001fc1b30d7d5",
       "slug": "clien-jirum-board-jirum-72e2b414",
       "title": "[에픽스토어] Strange Antiquities 무료 배포",
@@ -500,6 +503,71 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-15T15:14:58.488Z"
+      }
+    },
+    {
+      "id": "dl_culture-portal-free_395a597f3fc029f3",
+      "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-a1f8af8b",
+      "title": "성남아트센터 마티네 콘서트 '독일, 음악의 숲' 초대 이벤트",
+      "summary": "기대평을 남기면 성남아트센터 마티네 콘서트 티켓 증정 응모 가능",
+      "description": "성남아트센터에서 진행되는 마티네 콘서트 '독일, 음악의 숲' 공연에 독자를 초대하는 이벤트입니다. 기대평을 남기고 응모하면 추첨을 통해 관람 기회를 제공합니다.",
+      "brand": {
+        "name": "(재)성남문화재단"
+      },
+      "category": "culture",
+      "dealType": "giveaway",
+      "difficulty": "normal",
+      "price": {
+        "original": 25000,
+        "final": 0,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false,
+        "perPersonLimit": 1
+      },
+      "period": {
+        "startAt": "2026-03-19T00:00:00+09:00",
+        "endAt": "2026-12-17T23:59:59+09:00"
+      },
+      "benefit": {
+        "amount": 25000,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=370191&menuNo=200010&pageIndex=1",
+        "label": "문화초대이벤트 응모하기"
+      },
+      "howTo": [
+        "문화포털 상세 페이지 하단의 '문화초대이벤트 응모하기' 섹션으로 이동",
+        "공연에 대한 기대평을 댓글로 작성",
+        "응모하기 버튼을 클릭하여 완료"
+      ],
+      "caution": [
+        "만 7세 이상 관람 가능합니다.",
+        "공연 일정은 운영사에 따라 변경될 수 있습니다.",
+        "이벤트 댓글은 비공개로 등록되며 마이페이지에서 확인 가능합니다."
+      ],
+      "tags": [
+        "성남아트센터",
+        "마티네콘서트",
+        "무료초대",
+        "공연이벤트",
+        "클래식",
+        "문화포털",
+        "티켓증정",
+        "성남문화재단"
+      ],
+      "source": {
+        "name": "문화포털 문화정보",
+        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=370191&menuNo=200010&pageIndex=1",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "method": "llm",
+        "confidence": 0.9
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-17T01:41:32.769Z"
       }
     },
     {
@@ -823,6 +891,58 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-10T09:11:45.198Z"
+      }
+    },
+    {
+      "id": "dl_dealbada-hotdeal_a8316140232e49f3",
+      "slug": "dealbada-hotdeal-bbs-board-php-37130bd4",
+      "title": "[카카오] 간장게장 소 1.5kg",
+      "summary": "친구추가 쿠폰 적용 시 27,900원 (무료배송)",
+      "description": "카카오에서 판매 중인 간장게장 1.5kg 상품입니다. 친구추가 1천원 쿠폰을 적용하면 27,900원에 구매 가능하며, 카카오페이 결제 시 추가 할인이 적용될 수 있습니다.",
+      "brand": {
+        "name": "카카오"
+      },
+      "category": "food",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "original": 28900,
+        "final": 27900,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-17T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "benefit": {
+        "amount": 1000,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573398&page=1",
+        "label": "상세 보기"
+      },
+      "howTo": [
+        "카카오 친구추가 1천원 쿠폰 받기",
+        "상품 결제 시 해당 쿠폰 적용",
+        "카카오페이 결제 수단 선택 시 추가 할인 혜택 확인"
+      ],
+      "caution": ["카카오페이 할인 혜택은 결제 조건에 따라 달라질 수 있습니다."],
+      "tags": ["간장게장", "카카오", "식품", "할인", "무료배송", "카카오페이", "반찬"],
+      "source": {
+        "name": "딜바다 국내핫딜",
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573398&page=1",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "method": "llm",
+        "confidence": 0.9
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-17T01:41:32.769Z"
       }
     },
     {
@@ -1461,6 +1581,65 @@
       }
     },
     {
+      "id": "dl_ggcf-culture_f64014e04a17447b",
+      "slug": "ggcf-culture-view-6b22440285a3b159495b0875-e2a253cd",
+      "title": "2026 이천문화재단 크리스마스 콘서트 홍진호x고상지",
+      "summary": "첼리스트 홍진호와 반도네오니스트 고상지가 함께하는 크리스마스 기념 콘서트",
+      "description": "이천아트홀 소공연장에서 열리는 크리스마스 콘서트입니다. 첼리스트 홍진호, 반도네오니스트 고상지, 피아니스트 최문석, 퍼커셔니스트 렉토루즈가 출연하여 아름다운 선율을 선사합니다.",
+      "brand": {
+        "name": "이천문화재단"
+      },
+      "category": "culture",
+      "dealType": "discount",
+      "difficulty": "normal",
+      "price": {
+        "final": 10000,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": true
+      },
+      "period": {
+        "startAt": "2026-12-24T19:30:00+09:00",
+        "endAt": "2026-12-24T23:59:59+09:00"
+      },
+      "link": {
+        "url": "https://www.artic.or.kr/base/nrr/performance/read?performanceNo=2244&menuLevel=3&menuNo=16",
+        "label": "상세보기 및 예매"
+      },
+      "howTo": [
+        "이천문화재단 누리집(홈페이지) 접속",
+        "공연 예매 메뉴에서 해당 공연 선택",
+        "좌석 선택 및 결제 진행"
+      ],
+      "caution": [
+        "R석은 20,000원, S석은 10,000원입니다.",
+        "공연 시간은 19시 30분이며 러닝타임이 존재합니다.",
+        "상세 관람 등급 및 주의사항은 예매 페이지를 확인해 주세요."
+      ],
+      "tags": [
+        "크리스마스",
+        "콘서트",
+        "홍진호",
+        "고상지",
+        "이천아트홀",
+        "이천문화재단",
+        "공연",
+        "클래식"
+      ],
+      "source": {
+        "name": "경기문화재단 문화행사",
+        "url": "https://ggc.ggcf.kr/cultureEvents/view/6b22440285a3b159495b0875",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "method": "llm",
+        "confidence": 1
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-17T01:41:32.769Z"
+      }
+    },
+    {
       "id": "dl_hana-event_1a4e8a1a5af61682",
       "slug": "hana-event-event01-1528821-152465-jsp-849f0f21",
       "title": "하나은행 날아라 태권브이 적금 가입 이벤트",
@@ -1861,15 +2040,15 @@
     {
       "id": "dl_hana-event_b49461830d3130cd",
       "slug": "hana-event-event01-1529890-152465-jsp-0fabeed5",
-      "title": "첫 국민연금은 하나은행으로~연금 받으면 최대 6만원 혜택!",
-      "summary": "하나은행으로 첫 국민연금 약속하고 받으면 최대 6만원 상당 혜택과 추첨 경품 제공",
-      "description": "1963년 12월 ~ 1964년 5월 출생 손님이 하나은행으로 첫 국민연금을 받기로 약속하고 수급 시 다이소 상품권 및 현금 캐시백 지급",
+      "title": "하나은행 첫 국민연금 수급 이벤트 최대 6만원 혜택",
+      "summary": "하나은행으로 첫 국민연금 수급 약속 시 다이소 상품권 5천원, 실제 수급 시 최대 5.5만원 추가 혜택",
+      "description": "1963년 12월에서 1964년 5월 사이 출생한 고객을 대상으로, 하나은행으로 첫 국민연금을 받기로 약속하고 실제 수급 시 현금 캐시백과 상품권을 증정합니다. 추가로 로봇청소기 등 경품 추첨 기회도 제공됩니다.",
       "brand": {
         "name": "하나은행"
       },
       "category": "finance",
       "dealType": "cashback",
-      "difficulty": "normal",
+      "difficulty": "hard",
       "price": {
         "final": 0,
         "currency": "KRW"
@@ -1892,26 +2071,37 @@
         "label": "하나원큐에서 이벤트 참여하기"
       },
       "howTo": [
-        "하나원큐 앱에서 이벤트 신청(응모)하기",
-        "국민연금 첫 수급 계좌를 하나은행으로 신청하기",
-        "첫 회 국민연금 받기"
+        "하나원큐 앱에서 이벤트 신청(응모)하기 버튼 클릭",
+        "국민연금 첫 수급 계좌를 하나은행으로 신청",
+        "2027년 상반기 중 하나은행 계좌로 첫 국민연금 수령"
       ],
       "caution": [
         "1963년 12월 ~ 1964년 5월 출생 손님 대상",
-        "달달하나 통장으로 연금 수급 시 이벤트 대상에서 제외",
-        "이벤트 혜택 수령을 위해 마케팅동의 필요"
+        "달달하나 통장으로 연금 수급 시 대상에서 제외",
+        "마케팅 동의 필요",
+        "2026년 1~11월 기간 중 하나은행으로 4대연금 수급 이력이 있는 경우 제외",
+        "현금 캐시백은 2회에 걸쳐 분할 지급 (1회차 3만원, 3개월 연속 수급 시 2만원)"
       ],
-      "tags": ["하나은행", "국민연금", "캐시백", "다이소상품권", "앱테크", "금융이벤트"],
+      "tags": [
+        "하나은행",
+        "국민연금",
+        "캐시백",
+        "다이소상품권",
+        "금융이벤트",
+        "63년생",
+        "64년생",
+        "경품추첨"
+      ],
       "source": {
         "name": "하나은행 이벤트",
         "url": "https://m.kebhana.com/cont/event/new/event01/1529890_152465.jsp",
-        "collectedAt": "2026-12-15T15:14:58.488Z",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 1
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-15T15:14:58.488Z"
+        "updatedAt": "2026-12-17T01:41:32.769Z"
       }
     },
     {
@@ -2021,9 +2211,9 @@
     {
       "id": "dl_kakamuka-nearexpiry_a96db1974bc045de",
       "slug": "kakamuka-nearexpiry-category-display-ea87b07c",
-      "title": "롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g 할인",
-      "summary": "소비기한 임박 상품으로 3,500원 정가 제품을 700원에 판매합니다.",
-      "description": "롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g 소비기한 2026년 12월 28일 제품 할인 판매",
+      "title": "롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g",
+      "summary": "소비자가 3,500원 상당의 롯데 짱셔요 자몽 맛을 소비기한 임박 할인으로 500원에 판매합니다.",
+      "description": "소비기한 2026년 12월 28일까지인 롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g 상품을 500원에 세일 판매합니다.",
       "brand": {
         "name": "롯데"
       },
@@ -2032,37 +2222,38 @@
       "difficulty": "easy",
       "price": {
         "original": 3500,
-        "final": 700,
+        "final": 500,
         "currency": "KRW"
       },
       "limit": {
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-16T00:00:00+09:00",
-        "endAt": "2026-12-28T23:59:59+09:00"
+        "startAt": "2026-12-17T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
       },
       "benefit": {
-        "amount": 2800,
+        "amount": 3000,
         "isMax": false
       },
       "link": {
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EB%A1%AF%EB%8D%B0-%EC%A7%B1%EC%85%94%EC%9A%94-%EC%8B%A0%EB%A7%9B-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%8C%A9-%EC%8A%A4%EC%9C%84%ED%8B%B0-%EC%9E%90%EB%AA%BD-151g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261228/15868/category/28/display/1/",
-        "label": "상품 페이지 바로가기"
+        "label": "구매하러 가기"
       },
-      "howTo": ["상품 페이지 접속", "할인된 가격으로 구매"],
-      "caution": ["소비기한이 2026년 12월 28일까지인 임박 상품입니다."],
-      "tags": ["롯데", "짱셔요", "할인", "임박상품", "간식", "젤리"],
+      "howTo": ["링크 페이지에 접속하여 상품을 장바구니에 담고 결제합니다."],
+      "caution": ["소비기한(2026년 12월 28일)을 반드시 확인 후 구매하세요."],
+      "tags": ["롯데", "짱셔요", "스위티자몽", "간식", "소비기한임박", "까까무카", "할인"],
       "source": {
         "name": "까까무카 소비기한 임박",
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EB%A1%AF%EB%8D%B0-%EC%A7%B1%EC%85%94%EC%9A%94-%EC%8B%A0%EB%A7%9B-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%8C%A9-%EC%8A%A4%EC%9C%84%ED%8B%B0-%EC%9E%90%EB%AA%BD-151g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261228/15868/category/28/display/1/",
-        "collectedAt": "2026-12-15T15:14:58.488Z",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
         "method": "llm",
-        "confidence": 1
+        "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-15T15:14:58.488Z"
+        "updatedAt": "2026-12-17T01:41:32.769Z"
       }
     },
     {
@@ -2114,11 +2305,11 @@
     {
       "id": "dl_megagtv-refurb_d170a039d426fa62",
       "slug": "megagtv-refurb-product-detail-html-c7ae3f37",
-      "title": "삼성 50인치 4K UHD 스마트 TV (50TU7000) 할인",
-      "summary": "삼성 50인치 4K UHD 스마트 TV를 정가 대비 약 49% 할인된 600,000원에 판매합니다.",
-      "description": "삼성전자의 50인치 4K UHD 스마트 TV(모델명: 50TU7000) 제품입니다. 스탠드형 또는 벽걸이형으로 설치가 가능합니다.",
+      "title": "삼성TV 50TU7000 50인치 4K UHD 스마트TV 리퍼 할인",
+      "summary": "소비자가 118만원 상당의 삼성 50인치 4K UHD 스마트TV를 60만원에 판매합니다.",
+      "description": "삼성TV 50TU7000 50인치 4K UHD 스마트TV (스탠드/벽걸이 설치 가능) 리퍼 특가 판매 정보입니다.",
       "brand": {
-        "name": "삼성전자"
+        "name": "삼성"
       },
       "category": "shopping",
       "dealType": "discount",
@@ -2132,7 +2323,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-16T00:00:00+09:00",
+        "startAt": "2026-12-17T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -2142,28 +2333,20 @@
       },
       "link": {
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
-        "label": "구매하러 가기"
+        "label": "구매하기"
       },
-      "howTo": [
-        "상세 페이지 접속",
-        "스탠드 또는 벽걸이 설치 옵션 확인",
-        "구매하기 버튼 클릭하여 결제"
-      ],
-      "caution": [
-        "재고 소진 시 조기 종료될 수 있습니다.",
-        "설치 환경에 따라 추가 비용이 발생할 수 있으니 상세 페이지를 확인하세요."
-      ],
-      "tags": ["삼성TV", "50인치TV", "4K", "UHD", "스마트TV", "가전할인", "리퍼TV", "메가몰"],
+      "howTo": ["판매 페이지 접속 후 상품 구매"],
+      "tags": ["삼성TV", "50인치TV", "4KTV", "스마트TV", "리퍼TV", "가전할인"],
       "source": {
         "name": "메가몰 리퍼 TV",
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
-        "collectedAt": "2026-12-15T15:14:58.488Z",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-15T15:14:58.488Z"
+        "updatedAt": "2026-12-17T01:41:32.769Z"
       }
     },
     {
@@ -2520,6 +2703,52 @@
       }
     },
     {
+      "id": "dl_ppomppu-hot_72d4f5955dd3eb87",
+      "slug": "ppomppu-hot-zboard-view-php-dadef399",
+      "title": "홈앤쇼핑 퍼실 딥클린 액체세제 2.5L 4개 + 프릴 300ml",
+      "summary": "40% 상품쿠폰과 카드 7% 할인 적용 시 47,160원, 25% 추가 적립 시 체감가 35,370원",
+      "brand": {
+        "name": "홈앤쇼핑"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 47160,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-17T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757118",
+        "label": "뽐뿌 게시글 보기"
+      },
+      "howTo": [
+        "40% 상품쿠폰 적용",
+        "결제 시 카드 할인 7% 적용",
+        "구매 후 25% 추가 적립 혜택 신청"
+      ],
+      "caution": ["체감가 35,370원 환산 시 25% 적립금 혜택이 포함됩니다."],
+      "tags": ["홈앤쇼핑", "퍼실", "액체세제", "프릴", "주방세제", "할인", "체감가"],
+      "source": {
+        "name": "뽐뿌 뽐뿌게시판",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757118",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-17T01:41:32.769Z"
+      }
+    },
+    {
       "id": "dl_ppomppu-hot_8603075234f524d5",
       "slug": "ppomppu-hot-zboard-view-php-ade641dc",
       "title": "[지마켓] 아이더 라벨르 남성 윈드스토퍼 캐시미어 미들 코트 구스다운자켓",
@@ -2694,6 +2923,53 @@
       }
     },
     {
+      "id": "dl_ppomppu-hot_e91524014bb9116b",
+      "slug": "ppomppu-hot-zboard-view-php-3b893e09",
+      "title": "[옥션] 센소다인 오리지날 플러스 민감성치약 100g 6개",
+      "summary": "센소다인 민감성치약 6개 세트 쿠폰 적용 시 20,800원 무료배송",
+      "description": "센소다인 오리지날 플러스 민감성치약 100g 6개 세트입니다. 누구나 5% 쿠폰을 적용하여 할인가에 구매할 수 있습니다.",
+      "brand": {
+        "name": "센소다인"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 20800,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-17T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757122",
+        "label": "옥션에서 보기"
+      },
+      "howTo": [
+        "옥션 상품 페이지에 접속합니다.",
+        "누구나 받을 수 있는 5% 할인 쿠폰을 다운로드합니다.",
+        "결제 시 쿠폰을 적용하여 20,800원에 구매합니다."
+      ],
+      "caution": ["쿠폰 적용 여부에 따라 최종 결제 금액이 달라질 수 있습니다."],
+      "tags": ["센소다인", "치약", "민감성치약", "옥션", "할인", "무료배송", "생활용품"],
+      "source": {
+        "name": "뽐뿌 뽐뿌게시판",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757122",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "method": "llm",
+        "confidence": 0.9
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-17T01:41:32.769Z"
+      }
+    },
+    {
       "id": "dl_ppomppu-hot_ea6cab7e4453188b",
       "slug": "ppomppu-hot-zboard-view-php-ab401c12",
       "title": "[G마켓] 100% 폴리카보네이트 캐리어 특가",
@@ -2831,6 +3107,56 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-15T15:14:58.488Z"
+      }
+    },
+    {
+      "id": "dl_ruliweb-market_3247d6c3fd9a65e6",
+      "slug": "ruliweb-market-board-read-c32556d4",
+      "title": "[네이버] 북앤라이프 도서문화상품권 5만원권 (46,500원 / 무료)",
+      "summary": "북앤라이프 도서문화상품권 5만원권을 7% 할인된 46,500원에 판매 중입니다.",
+      "description": "네이버 스마트스토어 북앤라이프 공식 스토어에서 도서문화상품권 5만원권을 7% 할인된 가격인 46,500원에 구매할 수 있습니다.",
+      "brand": {
+        "name": "북앤라이프"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "original": 50000,
+        "final": 46500,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-17T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "benefit": {
+        "amount": 3500,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://m.smartstore.naver.com/booknlifestore/products/13893879719",
+        "label": "네이버 스마트스토어 바로가기"
+      },
+      "howTo": [
+        "상세 링크를 눌러 네이버 스마트스토어 북앤라이프 상품 페이지에 접속합니다.",
+        "상품 옵션 확인 후 46,500원에 구매를 진행합니다."
+      ],
+      "tags": ["북앤라이프", "도서문화상품권", "상품권", "네이버", "스마트스토어", "할인"],
+      "source": {
+        "name": "루리웹 예판·핫딜",
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/109925",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-17T01:41:32.769Z"
       }
     },
     {
@@ -3268,6 +3594,70 @@
       }
     },
     {
+      "id": "dl_ruliweb-market_d6f22fbf7f7217ce",
+      "slug": "ruliweb-market-board-read-2bd694e3",
+      "title": "[네이버] 베이스어스 초고속 보조배터리 30W 10,000mAh",
+      "summary": "베이스어스 30W 보조배터리 특가, 네이버 멤버십 쿠폰 적용 시 17,910원",
+      "description": "30W 초고속 충전과 187g의 가벼운 무게를 자랑하는 베이스어스 보조배터리입니다. 디스플레이로 잔량 확인이 가능하며 CCC 인증을 받았습니다.",
+      "brand": {
+        "name": "베이스어스"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "original": 19900,
+        "final": 17910,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-17T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "benefit": {
+        "amount": 1990,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://shopping.naver.com/event/6ae80bb199587a3115b64f94",
+        "label": "구매하러 가기"
+      },
+      "howTo": [
+        "제공된 네이버 쇼핑 링크로 접속",
+        "홀리데이 쿠폰 다운로드",
+        "결제 시 쿠폰 적용 (네이버 멤버십 회원)"
+      ],
+      "caution": [
+        "네이버 멤버십 회원일 경우에만 최대 할인율 적용",
+        "홀리데이 쿠폰 적용 여부를 반드시 확인하세요"
+      ],
+      "tags": [
+        "베이스어스",
+        "보조배터리",
+        "초고속충전",
+        "네이버쇼핑",
+        "홀리데이쿠폰",
+        "IT기기",
+        "가전",
+        "특가"
+      ],
+      "source": {
+        "name": "루리웹 예판·핫딜",
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/109928",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-17T01:41:32.769Z"
+      }
+    },
+    {
       "id": "dl_ruliweb-market_e33c40af040aa423",
       "slug": "ruliweb-market-board-read-abbde9fe",
       "title": "루미 레이싱 콕핏 레볼루션 2종 예약 판매 (무료배송)",
@@ -3564,8 +3954,8 @@
       "id": "dl_steam-specials_aed79483bbf0497d",
       "slug": "steam-specials-app-grand-theft-auto-v-6c657977",
       "title": "Grand Theft Auto V 인핸스드 50% 할인",
-      "summary": "Grand Theft Auto V 인핸스드를 50% 할인된 18,390원에 구매하세요.",
-      "description": "정상 가격 36,790원에서 50% 할인된 최종 할인가 18,390원입니다.",
+      "summary": "Steam에서 Grand Theft Auto V 인핸스드를 정가 36,790원에서 50% 할인된 18,390원에 판매합니다.",
+      "description": "Steam 특별 할인을 통해 Grand Theft Auto V 인핸스드 버전을 50% 할인된 가격에 구매할 수 있습니다.",
       "brand": {
         "name": "Steam"
       },
@@ -3581,7 +3971,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-16T00:00:00+09:00",
+        "startAt": "2026-12-17T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -3591,20 +3981,23 @@
       },
       "link": {
         "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_%EC%9D%B8%ED%95%B8%EC%8A%A4%EB%93%9C/?snr=1_7_7_2300_150_2",
-        "label": "스팀에서 구매하기"
+        "label": "Steam에서 보기"
       },
-      "howTo": ["스팀에서 Grand Theft Auto V 인핸스드 페이지 접속", "할인된 가격으로 구매"],
-      "tags": ["스팀", "GTA5", "게임할인", "문화", "PC게임"],
+      "howTo": [
+        "링크를 통해 Steam 구매 페이지에 접속합니다.",
+        "상품을 장바구니에 담고 결제를 진행합니다."
+      ],
+      "tags": ["Steam", "스팀", "GTA5", "게임할인", "GTA5인핸스드", "특별할인"],
       "source": {
         "name": "Steam 특별 할인",
         "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_%EC%9D%B8%ED%95%B8%EC%8A%A4%EB%93%9C/?snr=1_7_7_2300_150_2",
-        "collectedAt": "2026-12-15T15:14:58.488Z",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
         "method": "llm",
-        "confidence": 1
+        "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-15T15:14:58.488Z"
+        "updatedAt": "2026-12-17T01:41:32.769Z"
       }
     },
     {
@@ -3658,8 +4051,8 @@
       "id": "dl_steam-specials_ea7409de8081ba01",
       "slug": "steam-specials-app-dead-by-daylight-b8e06379",
       "title": "Dead by Daylight 60% 할인",
-      "summary": "Dead by Daylight 게임을 60% 할인된 가격인 8,600원에 구매 가능합니다.",
-      "description": "Dead by Daylight 게임을 정상가 21,500원에서 60% 할인된 8,600원에 판매합니다.",
+      "summary": "Dead by Daylight 게임 60% 할인",
+      "description": "정상 가격 ₩ 21,500에서 60% 할인된 최종 할인가 ₩ 8,600입니다.",
       "brand": {
         "name": "Steam"
       },
@@ -3675,7 +4068,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-16T00:00:00+09:00",
+        "startAt": "2026-12-17T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -3685,20 +4078,20 @@
       },
       "link": {
         "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/?snr=1_7_7_2300_150_3",
-        "label": "Steam에서 구매하기"
+        "label": "상점 바로가기"
       },
-      "howTo": ["Steam 페이지 접속", "할인된 가격으로 게임 구매"],
-      "tags": ["스팀", "게임", "할인", "데드바이데이라이트", "DeadbyDaylight"],
+      "howTo": ["스팀 상점 페이지 접속", "할인된 가격으로 구매"],
+      "tags": ["스팀", "게임", "할인", "데드바이데이라이트", "Steam"],
       "source": {
         "name": "Steam 특별 할인",
         "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/?snr=1_7_7_2300_150_3",
-        "collectedAt": "2026-12-15T15:14:58.488Z",
+        "collectedAt": "2026-12-17T01:41:32.769Z",
         "method": "llm",
         "confidence": 1
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-15T15:14:58.488Z"
+        "updatedAt": "2026-12-17T01:41:32.769Z"
       }
     }
   ]
