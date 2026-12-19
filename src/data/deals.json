@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-17T01:41:32.769Z",
+  "generatedAt": "2026-12-19T00:05:33.644Z",
   "deals": [
     {
       "id": "dl_ajd-card-event_8f352758faf3037b",
@@ -204,6 +204,51 @@
       }
     },
     {
+      "id": "dl_clien-jirum_89b3f03d01eac441",
+      "slug": "clien-jirum-board-jirum-2cd6927b",
+      "title": "에픽게임즈 스토어 My Time at Sandrock 무료 배포",
+      "summary": "공방 경영 시뮬레이션 RPG 게임 My Time at Sandrock을 19일 새벽 1시까지 무료로 소장할 수 있습니다.",
+      "description": "에픽게임즈 스토어에서 공방 경영 시뮬레이션 RPG 'My Time at Sandrock'을 기간 한정 무료 배포합니다. 라이브러리에 등록 시 영구 소장 가능합니다.",
+      "brand": {
+        "name": "에픽게임즈"
+      },
+      "category": "culture",
+      "dealType": "free",
+      "difficulty": "easy",
+      "price": {
+        "final": 0,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-18T00:00:00+09:00",
+        "endAt": "2026-12-19T01:00:00+09:00"
+      },
+      "link": {
+        "url": "https://store.epicgames.com/p/my-time-at-sandrock",
+        "label": "에픽게임즈에서 받기"
+      },
+      "howTo": [
+        "에픽게임즈 스토어 링크 접속",
+        "에픽게임즈 계정 로그인 후 받기(주문) 클릭하여 라이브러리에 등록"
+      ],
+      "caution": ["12월 19일 새벽 1시까지만 무료 배포가 진행됩니다."],
+      "tags": ["에픽게임즈", "무료게임", "샌드로크", "RPG", "PC게임", "에픽스토어"],
+      "source": {
+        "name": "클리앙 알뜰구매",
+        "url": "https://www.clien.net/service/board/jirum/19310133",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-19T00:05:33.644Z"
+      }
+    },
+    {
       "id": "dl_clien-jirum_92c7355f74e8dedf",
       "slug": "clien-jirum-board-jirum-4c3ba49b",
       "title": "336 금연·전자담배 끊기 앱 평생 전체 이용권 일시 무료",
@@ -348,100 +393,6 @@
       }
     },
     {
-      "id": "dl_clien-jirum_da71b1276ebeec26",
-      "slug": "clien-jirum-board-jirum-aefa870f",
-      "title": "[에픽스토어] Skull and Bones Deluxe Edition 무료 배포",
-      "summary": "에픽스토어에서 Skull and Bones Deluxe Edition을 무료로 받아 가세요.",
-      "description": "에픽스토어에서 Skull and Bones Deluxe Edition을 무료로 배포 중입니다. 구매 링크를 통해 에픽게임즈 계정에 등록할 수 있습니다.",
-      "brand": {
-        "name": "에픽게임즈"
-      },
-      "category": "culture",
-      "dealType": "free",
-      "difficulty": "easy",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "link": {
-        "url": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
-        "label": "에픽스토어 바로가기"
-      },
-      "howTo": [
-        "에픽스토어 구매링크에 접속합니다.",
-        "에픽게임즈 계정으로 로그인 후 무료로 수령합니다."
-      ],
-      "tags": ["에픽스토어", "무료게임", "스컬앤본즈", "에픽게임즈", "PC게임"],
-      "source": {
-        "name": "클리앙 알뜰구매",
-        "url": "https://www.clien.net/service/board/jirum/19305874",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
-      }
-    },
-    {
-      "id": "dl_clien-jirum_e8f001fc1b30d7d5",
-      "slug": "clien-jirum-board-jirum-72e2b414",
-      "title": "[에픽스토어] Strange Antiquities 무료 배포",
-      "summary": "에픽스토어에서 추리 어드벤처 게임 'Strange Antiquities'를 무료로 배포합니다.",
-      "description": "에픽스토어에서 골동품 가게 운영 컨셉의 추리 어드벤처 게임 'Strange Antiquities(기묘한 골동품)'을 12월 11일 새벽 1시까지 무료로 받을 수 있습니다.",
-      "brand": {
-        "name": "에픽스토어"
-      },
-      "category": "culture",
-      "dealType": "free",
-      "difficulty": "easy",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-10T00:00:00+09:00",
-        "endAt": "2026-12-11T01:00:00+09:00"
-      },
-      "link": {
-        "url": "https://store.epicgames.com/p/strange-antiquities-e37660",
-        "label": "에픽스토어 바로가기"
-      },
-      "howTo": ["구매링크 접속 후 에픽스토어 로그인", "'받기' 버튼을 눌러 라이브러리에 등록"],
-      "caution": ["12월 11일 새벽 1시 이전까지 받기를 완료해야 합니다."],
-      "tags": [
-        "에픽스토어",
-        "무료게임",
-        "게임",
-        "StrangeAntiquities",
-        "기묘한골동품",
-        "에픽게임즈"
-      ],
-      "source": {
-        "name": "클리앙 알뜰구매",
-        "url": "https://www.clien.net/service/board/jirum/19304471",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
-      }
-    },
-    {
       "id": "dl_culture-portal-free_0eca19a18f304531",
       "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-3e0e9044",
       "title": "롯데콘서트홀 '오르간 오딧세이' 공연 초대 이벤트",
@@ -571,53 +522,6 @@
       }
     },
     {
-      "id": "dl_culture-portal-free_4769bdac01321b24",
-      "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-b6f20db8",
-      "title": "'Invisible Actors' 전시 무료 관람",
-      "summary": "대구 갤러리 팔조에서 'Invisible Actors' 전시를 무료로 관람할 수 있습니다. 전시 기간은 2025-12-09부터 2026-12-10까지이며, 전체연령이 관람할 수 있습니다.",
-      "brand": {
-        "name": "문화포털 문화정보"
-      },
-      "category": "culture",
-      "dealType": "free",
-      "difficulty": "easy",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2025-12-09T00:00:00+09:00",
-        "endAt": "2026-12-10T23:59:59+09:00"
-      },
-      "link": {
-        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=362073&menuNo=200010&pageIndex=1",
-        "label": "문화포털 전시 상세 페이지"
-      },
-      "howTo": [
-        "갤러리 팔조(대구광역시 수성구 용학로 145-3)를 방문해 전시를 관람합니다.",
-        "전체연령 관람 가능하며, 관람료는 무료입니다."
-      ],
-      "caution": [
-        "공연 일정은 운영사에 따라 변경될 수 있습니다.",
-        "당일 관람은 예매 사이트별 기준(전일 마감 등)에 따라 불가할 수 있으니 사전 확인 바랍니다."
-      ],
-      "tags": ["무료전시", "갤러리팔조", "대구전시", "InvisibleActors", "전체연령"],
-      "source": {
-        "name": "문화포털 문화정보",
-        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=362073&menuNo=200010&pageIndex=1",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
-        "method": "llm",
-        "confidence": 0.9
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
-      }
-    },
-    {
       "id": "dl_culture-portal-free_5dfa7cd628c1a1d0",
       "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-69207d6f",
       "title": "대전시립미술관 열린수장고 상설전 《DMA 소장품 하이라이트 2026》 무료 관람",
@@ -663,59 +567,63 @@
       }
     },
     {
-      "id": "dl_culture-portal-free_c69563c99c1be2ca",
-      "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-56a74c4a",
-      "title": "[강남문화재단] Still/ Moving 전시 문화초대이벤트",
-      "summary": "강남문화재단 Still/ Moving 전시 관람을 위한 문화초대이벤트 응모",
-      "description": "주오스트리아 한국문화원 Still/ Moving 전시와 연계된 문화초대이벤트입니다. 기대평을 남기고 응모하여 관람 기회를 얻을 수 있습니다.",
+      "id": "dl_culture-portal-free_5f10eba5c0644b4f",
+      "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-ff293d9f",
+      "title": "키즈 마티네 콘서트",
+      "summary": "경기 김포아트홀에서 열리는 키즈 마티네 콘서트 정보 및 문화초대이벤트 응모",
+      "description": "만 36개월 이상 관람 가능한 키즈 마티네 콘서트 일반권 예매 및 문화초대이벤트",
       "brand": {
-        "name": "강남문화재단"
+        "name": "김포문화재단"
       },
       "category": "culture",
-      "dealType": "giveaway",
+      "dealType": "discount",
       "difficulty": "easy",
       "price": {
-        "final": 0,
+        "original": 10000,
+        "final": 10000,
         "currency": "KRW"
       },
       "limit": {
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
+        "startAt": "2026-02-21T00:00:00+09:00",
+        "endAt": "2026-12-19T23:59:59+09:00"
       },
       "link": {
-        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=400748&menuNo=200010&pageIndex=1",
-        "label": "응모하기"
+        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=387182&menuNo=200010&pageIndex=1",
+        "label": "문화포털 원문"
       },
-      "howTo": ["하단에 기대평 작성", "응모하기 버튼 클릭"],
-      "caution": ["이벤트 댓글은 비공개로 등록되며 마이페이지에서 확인할 수 있습니다."],
-      "tags": ["문화초대", "전시이벤트", "강남문화재단", "공연초대", "문화포털"],
+      "howTo": ["공연 정보 확인 및 예매", "하단 이벤트란에 기대평을 남기고 응모하기 버튼 클릭"],
+      "caution": [
+        "공연 일정은 운영사에 따라 변경될 수 있음",
+        "당일 공연은 예매 사이트별 기준에 따라 예약이 불가할 수 있음"
+      ],
+      "tags": ["문화콘서트", "키즈콘서트", "김포아트홀", "어린이공연", "문화초대이벤트"],
       "source": {
         "name": "문화포털 문화정보",
-        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=400748&menuNo=200010&pageIndex=1",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
+        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=387182&menuNo=200010&pageIndex=1",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
         "confidence": 0.85
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
-      "id": "dl_dealbada-free_4636130413105977",
-      "slug": "dealbada-free-bbs-board-php-ee31ba57",
-      "title": "[필립스] 커피 무료증정 카페 이벤트",
-      "summary": "필립스에서 진행하는 커피 무료 증정 이벤트 (~12/3)",
+      "id": "dl_dealbada-free_30bdf3e583db1bd4",
+      "slug": "dealbada-free-bbs-board-php-907b1b61",
+      "title": "안동 한국문화테마파크 크리스마스 무료 입장 및 금 1돈 커플 대회",
+      "summary": "12월 25~26일 안동 한국문화테마파크 무료 입장! 금 1돈이 걸린 커플 대회와 공연 등 다양한 행사 진행",
+      "description": "안동 한국문화테마파크에서 '루돌프의 첫 휴가'라는 이름으로 크리스마스 행사가 열립니다. 행사 기간 동안 입장료가 무료이며, 금 1돈이 상품으로 걸린 최강커플 선발대회와 어린이 루돌프 선발대회, 조선판 호두까기 인형 공연 등이 진행됩니다.",
       "brand": {
-        "name": "필립스"
+        "name": "한국문화테마파크"
       },
-      "category": "cafe",
+      "category": "culture",
       "dealType": "free",
-      "difficulty": "easy",
+      "difficulty": "normal",
       "price": {
         "final": 0,
         "currency": "KRW"
@@ -724,24 +632,44 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-11-16T00:00:00+09:00",
-        "endAt": "2026-12-03T23:59:59+09:00"
+        "startAt": "2026-12-25T00:00:00+09:00",
+        "endAt": "2026-12-26T23:59:59+09:00"
       },
       "link": {
-        "url": "https://www.dealbada.com/bbs/board.php?bo_table=event_free&amp;wr_id=28420",
-        "label": "상세보기"
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=event_free&amp;wr_id=28430",
+        "label": "행사 정보 확인하기"
       },
-      "tags": ["필립스", "커피", "무료증정", "카페", "이벤트"],
+      "howTo": [
+        "12월 25일 또는 26일에 경북 안동시 한국문화테마파크 방문",
+        "행사 기간 내 무료 입장 혜택 적용",
+        "최강커플 선발대회(12/26) 등 주요 프로그램은 사전 신청 절차 확인 후 접수",
+        "호두까기 인형 공연 관람 희망 시 사전 예약 필수"
+      ],
+      "caution": [
+        "행사 운영 시간은 오전 10시부터 오후 4시까지입니다.",
+        "대회 및 공연은 사전 신청/예약이 필요하며 조기 마감될 수 있습니다.",
+        "프로그램별로 참여 조건 및 연령 제한이 다를 수 있으니 상세 내용을 확인해야 합니다."
+      ],
+      "tags": [
+        "안동",
+        "크리스마스",
+        "무료입장",
+        "한국문화테마파크",
+        "커플대회",
+        "금1돈",
+        "가족나들이",
+        "경북여행"
+      ],
       "source": {
         "name": "딜바다 무료이벤트",
-        "url": "https://www.dealbada.com/bbs/board.php?bo_table=event_free&amp;wr_id=28420",
-        "collectedAt": "2026-11-19T02:14:35.690Z",
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=event_free&amp;wr_id=28430",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
-        "confidence": 0.75
+        "confidence": 0.9
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-11-19T02:14:35.690Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -789,6 +717,54 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-12T10:52:48.132Z"
+      }
+    },
+    {
+      "id": "dl_dealbada-hotdeal_0c4954a042447125",
+      "slug": "dealbada-hotdeal-bbs-board-php-47ae54cf",
+      "title": "필립스 스탠드형 스팀다리미 올인원 8500시리즈 AIS8540/80 리퍼 할인",
+      "summary": "필립스 하이엔드 스팀다리미 리퍼 제품 229,000원 무료배송 할인 판매",
+      "description": "할인가액 평균 36.9만원짜리 다리미 중 하이엔드 라인 리퍼 제품 할인. 229,000원에 무료배송으로 판매 중.",
+      "brand": {
+        "name": "필립스"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "original": 369000,
+        "final": 229000,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-19T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "benefit": {
+        "amount": 140000,
+        "isMax": false
+      },
+      "link": {
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573440&page=1",
+        "label": "딜바다 원문 보기"
+      },
+      "howTo": ["원문 링크를 통해 판매 페이지 접속", "상품 확인 후 구매 진행"],
+      "caution": ["리퍼 제품이므로 상태를 확인 후 구매하시기 바랍니다."],
+      "tags": ["필립스", "스팀다리미", "스탠드다리미", "리퍼", "할인", "가전"],
+      "source": {
+        "name": "딜바다 국내핫딜",
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573440&page=1",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
+        "method": "llm",
+        "confidence": 0.85
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -851,49 +827,6 @@
       }
     },
     {
-      "id": "dl_dealbada-hotdeal_6349d1860355a75c",
-      "slug": "dealbada-hotdeal-bbs-board-php-67dd1b02",
-      "title": "라엘 유기농 순면커버 생리대 8팩 + 입오버 2팩 + 롱라이너 증정",
-      "summary": "라엘 공식홈에서 유기농 순면커버 생리대 세트를 58,900원에 판매하며 구매 금액대별 사은품 및 쿠폰 혜택을 제공합니다.",
-      "description": "라엘 생리대 세트 58,900원 무료배송 행사입니다.\n- 6만원 이상 구매 시: 청결티슈 10매 증정\n- 7만원 이상 구매 시: 10% 할인 쿠폰 적용 가능\n- 10만원 이상 구매 시: 생리대 대형 1팩 + 청결티슈 추가 증정\n- 신규회원 5만원 이상 구매 시: 수면양말 1세트 증정",
-      "brand": {
-        "name": "라엘"
-      },
-      "category": "shopping",
-      "dealType": "discount",
-      "difficulty": "easy",
-      "price": {
-        "final": 58900,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-10T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "link": {
-        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573278&page=1",
-        "label": "딜바다 게시글 확인"
-      },
-      "howTo": ["라엘 공식 홈페이지에서 해당 구성 상품을 구매합니다."],
-      "caution": ["사은품 및 쿠폰 혜택은 최종 결제 금액 조건에 따라 달라질 수 있습니다."],
-      "tags": ["라엘", "생리대", "유기농생리대", "입오버", "롱라이너", "무료배송"],
-      "source": {
-        "name": "딜바다 국내핫딜",
-        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573278&page=1",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
-      }
-    },
-    {
       "id": "dl_dealbada-hotdeal_a8316140232e49f3",
       "slug": "dealbada-hotdeal-bbs-board-php-37130bd4",
       "title": "[카카오] 간장게장 소 1.5kg",
@@ -946,53 +879,6 @@
       }
     },
     {
-      "id": "dl_dealbada-hotdeal_a88cd6f4932ebed6",
-      "slug": "dealbada-hotdeal-bbs-board-php-fef8fe6f",
-      "title": "필립스 바리스티나 에스프레소 전자동 커피머신 화이트",
-      "summary": "톡딜위크 쿠폰 및 카카오페이 선착순 할인 적용가, 신세계 상품권 및 사은품 증정",
-      "description": "신세계 모바일 상품권 2만원 증정, 토마토 머그컵, 원두, 넉박스 제공. 톡딜위크 쿠폰 및 카카오페이 선착순 할인 적용",
-      "brand": {
-        "name": "필립스"
-      },
-      "category": "shopping",
-      "dealType": "discount",
-      "difficulty": "normal",
-      "price": {
-        "final": 396691,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": true
-      },
-      "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "benefit": {
-        "amount": 20000,
-        "isMax": false
-      },
-      "link": {
-        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573293&page=1",
-        "label": "딜바다에서 보기"
-      },
-      "howTo": ["톡딜위크 쿠폰 받기", "카카오페이 선착순 할인 적용하기"],
-      "caution": ["카카오페이 선착순 할인은 선착순 마감될 수 있습니다."],
-      "tags": ["필립스", "커피머신", "전자동커피머신", "카카오톡딜", "쇼핑"],
-      "source": {
-        "name": "딜바다 국내핫딜",
-        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573293&page=1",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
-        "method": "llm",
-        "confidence": 0.9
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
-      }
-    },
-    {
       "id": "dl_dealbada-hotdeal_afe63987ac21cf1d",
       "slug": "dealbada-hotdeal-bbs-board-php-77a3d104",
       "title": "[카카오] 도무스 에어글라스 오븐 올인원세트",
@@ -1031,48 +917,6 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-13T08:59:17.894Z"
-      }
-    },
-    {
-      "id": "dl_ggcf-culture_0b0d36ff1ee35016",
-      "slug": "ggcf-culture-view-6b07c12785a3b159495a2f35-c11dcc1f",
-      "title": "경기문화예술로 CIRCLE31 아카이브 전시 돌고 돌아 경기서클31",
-      "summary": "경기 예술인의 집에서 무료로 진행되는 아카이브 기획전시",
-      "description": "경기문화재단에서 주최하는 2026 경기문화예술로 CIRCLE31 아카이브 전시 <돌고 돌아 경기서클31>입니다. 경기 예술인의 집에서 무료로 관람할 수 있습니다.",
-      "brand": {
-        "name": "경기문화재단"
-      },
-      "category": "culture",
-      "dealType": "free",
-      "difficulty": "easy",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-11-25T00:00:00+09:00",
-        "endAt": "2026-12-10T23:59:59+09:00"
-      },
-      "link": {
-        "url": "https://ggcf.kr/exhibitions/218",
-        "label": "누리집 바로가기"
-      },
-      "howTo": ["운영시간(09:00~18:00) 내 경기 예술인의 집 방문 관람"],
-      "caution": ["일요일 및 공휴일, 11월 27일 휴관"],
-      "tags": ["경기문화재단", "무료전시", "경기서클31", "경기예술인의집", "기획전시", "문화행사"],
-      "source": {
-        "name": "경기문화재단 문화행사",
-        "url": "https://ggc.ggcf.kr/cultureEvents/view/6b07c12785a3b159495a2f35",
-        "collectedAt": "2026-11-29T01:50:03.390Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-11-29T01:50:03.390Z"
       }
     },
     {
@@ -2040,9 +1884,9 @@
     {
       "id": "dl_hana-event_b49461830d3130cd",
       "slug": "hana-event-event01-1529890-152465-jsp-0fabeed5",
-      "title": "하나은행 첫 국민연금 수급 이벤트 최대 6만원 혜택",
-      "summary": "하나은행으로 첫 국민연금 수급 약속 시 다이소 상품권 5천원, 실제 수급 시 최대 5.5만원 추가 혜택",
-      "description": "1963년 12월에서 1964년 5월 사이 출생한 고객을 대상으로, 하나은행으로 첫 국민연금을 받기로 약속하고 실제 수급 시 현금 캐시백과 상품권을 증정합니다. 추가로 로봇청소기 등 경품 추첨 기회도 제공됩니다.",
+      "title": "첫 국민연금 하나은행 약속 및 수급 시 최대 6만원 혜택",
+      "summary": "하나은행으로 첫 국민연금 약속 시 다이소 상품권 5천원, 연금 수급 시 최대 5만원 캐시백 및 추가 상품권 제공",
+      "description": "공유하기 약속하기 EVENT 첫 국민연금은 하나은행으로 받기로 약속하고 혜택 받으세요! 1963년 12월 ~ 1964년 5월 출생 손님 대상 약속한 손님 즉시 제공 혜택 약속만 해도 다이소 상품권 5천원. 첫 국민연금 받으시면 현금 캐시백 최대 5만원, 추가 다이소 상품권 5천원 제공.",
       "brand": {
         "name": "하나은행"
       },
@@ -2064,44 +1908,33 @@
       "benefit": {
         "amount": 60000,
         "isMax": true,
-        "baseAmount": 5000
+        "baseAmount": 10000
       },
       "link": {
         "url": "https://m.kebhana.com/cont/event/new/event01/1529890_152465.jsp",
         "label": "하나원큐에서 이벤트 참여하기"
       },
       "howTo": [
-        "하나원큐 앱에서 이벤트 신청(응모)하기 버튼 클릭",
-        "국민연금 첫 수급 계좌를 하나은행으로 신청",
-        "2027년 상반기 중 하나은행 계좌로 첫 국민연금 수령"
+        "하나원큐 앱에서 이벤트 참여하기(응모) 버튼 터치",
+        "국민연금 첫 수급 계좌를 하나은행으로 신청하기",
+        "첫 회 국민연금 수급하기"
       ],
       "caution": [
         "1963년 12월 ~ 1964년 5월 출생 손님 대상",
-        "달달하나 통장으로 연금 수급 시 대상에서 제외",
-        "마케팅 동의 필요",
-        "2026년 1~11월 기간 중 하나은행으로 4대연금 수급 이력이 있는 경우 제외",
-        "현금 캐시백은 2회에 걸쳐 분할 지급 (1회차 3만원, 3개월 연속 수급 시 2만원)"
+        "달달하나 통장으로 연금 수급 시 이벤트 대상에서 제외",
+        "이벤트 혜택 수령을 위해 마케팅 동의 필요"
       ],
-      "tags": [
-        "하나은행",
-        "국민연금",
-        "캐시백",
-        "다이소상품권",
-        "금융이벤트",
-        "63년생",
-        "64년생",
-        "경품추첨"
-      ],
+      "tags": ["하나은행", "국민연금", "캐시백", "다이소상품권", "앱테크", "금융이벤트"],
       "source": {
         "name": "하나은행 이벤트",
         "url": "https://m.kebhana.com/cont/event/new/event01/1529890_152465.jsp",
-        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
-        "confidence": 1
+        "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-17T01:41:32.769Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -2161,59 +1994,11 @@
       }
     },
     {
-      "id": "dl_kakamuka-nearexpiry_622996732cc158fe",
-      "slug": "kakamuka-nearexpiry-category-display-d66b3756",
-      "title": "장원 떡궁 찹쌀떡 80g 소비기한 임박 특가",
-      "summary": "장원 떡궁 찹쌀떡 80g을 500원에 할인 판매합니다.",
-      "description": "장원 떡궁 찹쌀떡 80g (소비기한 2026-12-21) 소비기한 임박 상품 세일",
-      "brand": {
-        "name": "장원"
-      },
-      "category": "food",
-      "dealType": "discount",
-      "difficulty": "easy",
-      "price": {
-        "original": 1500,
-        "final": 500,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-10T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "benefit": {
-        "amount": 1000,
-        "isMax": false
-      },
-      "link": {
-        "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EC%9E%A5%EC%9B%90-%EB%96%A1%EA%B6%81-%EC%B0%B9%EC%8C%80%EB%96%A1-80g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261221/15992/category/28/display/1/",
-        "label": "구매하기"
-      },
-      "howTo": ["까까무카 쇼핑몰 페이지 접속", "상품 구매 진행"],
-      "caution": ["소비기한: 2026-12-21"],
-      "tags": ["찹쌀떡", "떡", "간식", "특가", "할인", "소비기한임박"],
-      "source": {
-        "name": "까까무카 소비기한 임박",
-        "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EC%9E%A5%EC%9B%90-%EB%96%A1%EA%B6%81-%EC%B0%B9%EC%8C%80%EB%96%A1-80g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261221/15992/category/28/display/1/",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
-      }
-    },
-    {
       "id": "dl_kakamuka-nearexpiry_a96db1974bc045de",
       "slug": "kakamuka-nearexpiry-category-display-ea87b07c",
-      "title": "롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g",
-      "summary": "소비자가 3,500원 상당의 롯데 짱셔요 자몽 맛을 소비기한 임박 할인으로 500원에 판매합니다.",
-      "description": "소비기한 2026년 12월 28일까지인 롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g 상품을 500원에 세일 판매합니다.",
+      "title": "(세일) 롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g",
+      "summary": "소비기한 임박 롯데 짱셔요 자몽맛 151g을 정가 대비 약 85% 할인된 500원에 판매합니다.",
+      "description": "소비기한이 2026년 12월 28일까지인 롯데 짱셔요 신맛 마스터팩 스위티 자몽 151g 상품을 500원 특가로 판매하고 있습니다.",
       "brand": {
         "name": "롯데"
       },
@@ -2226,12 +2011,11 @@
         "currency": "KRW"
       },
       "limit": {
-        "firstComeFirstServed": false
+        "firstComeFirstServed": true
       },
       "period": {
-        "startAt": "2026-12-17T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
+        "startAt": "2026-12-19T00:00:00+09:00",
+        "endAt": "2026-12-28T23:59:59+09:00"
       },
       "benefit": {
         "amount": 3000,
@@ -2239,21 +2023,24 @@
       },
       "link": {
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EB%A1%AF%EB%8D%B0-%EC%A7%B1%EC%85%94%EC%9A%94-%EC%8B%A0%EB%A7%9B-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%8C%A9-%EC%8A%A4%EC%9C%84%ED%8B%B0-%EC%9E%90%EB%AA%BD-151g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261228/15868/category/28/display/1/",
-        "label": "구매하러 가기"
+        "label": "구매하기"
       },
-      "howTo": ["링크 페이지에 접속하여 상품을 장바구니에 담고 결제합니다."],
-      "caution": ["소비기한(2026년 12월 28일)을 반드시 확인 후 구매하세요."],
-      "tags": ["롯데", "짱셔요", "스위티자몽", "간식", "소비기한임박", "까까무카", "할인"],
+      "howTo": ["상세 페이지에서 상품을 확인합니다.", "구매하기 버튼을 눌러 결제를 진행합니다."],
+      "caution": [
+        "소비기한이 2026년 12월 28일까지인 상품입니다.",
+        "재고 소진 시 조기 종료될 수 있습니다."
+      ],
+      "tags": ["롯데", "짱셔요", "젤리", "자몽", "간식", "세일", "임박할인", "식품"],
       "source": {
         "name": "까까무카 소비기한 임박",
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EB%A1%AF%EB%8D%B0-%EC%A7%B1%EC%85%94%EC%9A%94-%EC%8B%A0%EB%A7%9B-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%8C%A9-%EC%8A%A4%EC%9C%84%ED%8B%B0-%EC%9E%90%EB%AA%BD-151g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-261228/15868/category/28/display/1/",
-        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 1
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-17T01:41:32.769Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -2305,11 +2092,11 @@
     {
       "id": "dl_megagtv-refurb_d170a039d426fa62",
       "slug": "megagtv-refurb-product-detail-html-c7ae3f37",
-      "title": "삼성TV 50TU7000 50인치 4K UHD 스마트TV 리퍼 할인",
-      "summary": "소비자가 118만원 상당의 삼성 50인치 4K UHD 스마트TV를 60만원에 판매합니다.",
-      "description": "삼성TV 50TU7000 50인치 4K UHD 스마트TV (스탠드/벽걸이 설치 가능) 리퍼 특가 판매 정보입니다.",
+      "title": "삼성 50인치 4K UHD 스마트 TV (50TU7000) 할인",
+      "summary": "삼성 50인치 4K UHD 스마트 TV를 정가 대비 약 49% 할인된 600,000원에 판매합니다.",
+      "description": "삼성전자의 50인치 4K UHD 스마트 TV(모델명: 50TU7000) 제품입니다. 스탠드형 또는 벽걸이형으로 설치가 가능합니다.",
       "brand": {
-        "name": "삼성"
+        "name": "삼성전자"
       },
       "category": "shopping",
       "dealType": "discount",
@@ -2323,7 +2110,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-17T00:00:00+09:00",
+        "startAt": "2026-12-19T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -2333,20 +2120,24 @@
       },
       "link": {
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
-        "label": "구매하기"
+        "label": "구매하러 가기"
       },
-      "howTo": ["판매 페이지 접속 후 상품 구매"],
-      "tags": ["삼성TV", "50인치TV", "4KTV", "스마트TV", "리퍼TV", "가전할인"],
+      "howTo": ["상세 페이지 접속", "스탠드 또는 벽걸이 설치 옵션 선택", "구매하기 버튼 클릭"],
+      "caution": [
+        "리퍼브 제품일 수 있으므로 상세 정보를 확인하시기 바랍니다.",
+        "설치 방식에 따라 추가 비용이 발생할 수 있습니다."
+      ],
+      "tags": ["삼성TV", "50인치TV", "4K", "UHD", "스마트TV", "가전할인", "리퍼TV"],
       "source": {
         "name": "메가몰 리퍼 TV",
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
-        "collectedAt": "2026-12-17T01:41:32.769Z",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-17T01:41:32.769Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -2486,45 +2277,6 @@
       }
     },
     {
-      "id": "dl_ppomppu-hot_2527c3553a4ec328",
-      "slug": "ppomppu-hot-zboard-view-php-fea4b69a",
-      "title": "[시월모바일] 평생 5G 통화기본 180GB+ 알뜰요금제 (월 27,830원)",
-      "summary": "시월모바일 평생 5G 통화기본 180GB+ (테더링 20GB) 알뜰요금제 월 27,830원",
-      "brand": {
-        "name": "시월모바일"
-      },
-      "category": "etc",
-      "dealType": "discount",
-      "difficulty": "normal",
-      "price": {
-        "final": 27830,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "link": {
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755889"
-      },
-      "tags": ["시월모바일", "알뜰폰", "5G요금제", "통신비할인"],
-      "source": {
-        "name": "뽐뿌 뽐뿌게시판",
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755889",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
-      }
-    },
-    {
       "id": "dl_ppomppu-hot_45639dfef43540b9",
       "slug": "ppomppu-hot-zboard-view-php-63ff14bc",
       "title": "지오다노 기모 테이퍼드 히든밴딩 슬랙스",
@@ -2658,48 +2410,56 @@
       }
     },
     {
-      "id": "dl_ppomppu-hot_5a5fec10e0fbf358",
-      "slug": "ppomppu-hot-zboard-view-php-af23182e",
-      "title": "G마켓 크록스 바야밴드 클로그",
-      "summary": "쿠폰과 결제 할인 적용 시 29,910원에 무료배송 구매가 가능합니다.",
-      "description": "지마켓에서 쿠폰 및 결제 할인 적용 시 크록스 바야밴드 클로그를 29,910원에 구매할 수 있습니다. 털 크록스도 3만원 초반대에 판매 중이며 구매자 중 추첨 50명에게 투썸플레이스 스트로베리 초콜릿 생크림 케이크를 증정합니다.",
+      "id": "dl_ppomppu-hot_584c8f35c3706c43",
+      "slug": "ppomppu-hot-zboard-view-php-6a67e539",
+      "title": "[옥션] 맥심 아라비카 100 커피믹스 200T",
+      "summary": "맥심 아라비카 100 커피믹스 200T(100T 2박스)를 무료배송 33,460원에 판매하며, 네이버페이 4,000원 혜택 시 체감가 29,460원입니다.",
+      "description": "옥션에서 맥심 아라비카 100 커피믹스 200T(100T 2박스)를 33,460원 무료배송으로 구매할 수 있습니다. 네이버페이 4,000원 혜택을 적용하면 체감가 29,460원(스틱당 약 147원)입니다.",
       "brand": {
-        "name": "G마켓"
+        "name": "맥심"
       },
-      "category": "shopping",
+      "category": "food",
       "dealType": "discount",
       "difficulty": "easy",
       "price": {
-        "final": 29910,
+        "final": 33460,
         "currency": "KRW"
       },
       "limit": {
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
+        "startAt": "2026-12-19T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
+      "benefit": {
+        "amount": 4000,
+        "isMax": false
+      },
       "link": {
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755888",
-        "label": "구매 링크 열기"
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757545",
+        "label": "구매하러 가기"
       },
       "howTo": [
-        "G마켓 이벤트/상품 페이지 접속",
-        "쿠폰 다운로드 및 결제 할인 선택 후 29,910원에 결제"
+        "링크를 통해 옥션 상품 페이지로 이동합니다.",
+        "상품 옵션 및 네이버페이 혜택 조건을 확인한 후 결제합니다."
       ],
-      "tags": ["지마켓", "G마켓", "크록스", "바야밴드", "클로그", "신발", "할인"],
+      "caution": [
+        "재고 소진 시 가격이 변동되거나 조기 품절될 수 있습니다.",
+        "네이버페이 혜택 적용 여부에 따라 체감가가 다를 수 있습니다."
+      ],
+      "tags": ["옥션", "맥심", "아라비카100", "커피믹스", "네이버페이", "핫딜"],
       "source": {
         "name": "뽐뿌 뽐뿌게시판",
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755888",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757545",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 0.9
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -2792,47 +2552,6 @@
       }
     },
     {
-      "id": "dl_ppomppu-hot_9a078b59f28966ae",
-      "slug": "ppomppu-hot-zboard-view-php-cbfa7101",
-      "title": "[지마켓] 아이더 남녀공용 푸퍼 다운자켓",
-      "summary": "아이더 남녀공용 덕 다운 푸퍼 자켓을 쿠폰 할인가 100,820원에 무료배송으로 판매합니다.",
-      "description": "덕 다운 푸퍼 자켓으로 블랙, 그레이 색상 선택이 가능하며 쿠폰 할인가 100,820원에 판매 중입니다.",
-      "brand": {
-        "name": "아이더"
-      },
-      "category": "shopping",
-      "dealType": "discount",
-      "difficulty": "easy",
-      "price": {
-        "final": 100820,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-10T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "link": {
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755570"
-      },
-      "howTo": ["지마켓 해당 상품 페이지에서 쿠폰을 받아 적용 후 구매합니다."],
-      "tags": ["지마켓", "아이더", "패딩", "다운자켓", "푸퍼 자켓", "의류", "쇼핑"],
-      "source": {
-        "name": "뽐뿌 뽐뿌게시판",
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755570",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
-      }
-    },
-    {
       "id": "dl_ppomppu-hot_c9627d7ba3846e80",
       "slug": "ppomppu-hot-zboard-view-php-47a50f0a",
       "title": "[오늘의집] 조선호텔 특제육수 포기김치 4kg",
@@ -2876,50 +2595,6 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-15T15:14:58.488Z"
-      }
-    },
-    {
-      "id": "dl_ppomppu-hot_ce26c0e171bbe451",
-      "slug": "ppomppu-hot-zboard-view-php-d8b5a98e",
-      "title": "[네이버] 1+등급 등심 200g x 2팩",
-      "summary": "선착순 쿠폰 및 알림 쿠폰 적용 시 1+등급 등심 400g을 27,620원 무료배송에 구매 가능합니다.",
-      "brand": {
-        "name": "네이버"
-      },
-      "category": "food",
-      "dealType": "coupon",
-      "difficulty": "easy",
-      "price": {
-        "final": 27620,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": true
-      },
-      "period": {
-        "startAt": "2026-12-10T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "link": {
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755569",
-        "label": "구매하러 가기"
-      },
-      "howTo": [
-        "선착순 쿠폰(00시, 10시, 18시) 및 알림 받기 쿠폰 다운로드",
-        "할인 적용 가격 27,620원에 결제"
-      ],
-      "tags": ["네이버", "소고기", "등심", "1플러스등급", "무료배송", "선착순쿠폰"],
-      "source": {
-        "name": "뽐뿌 뽐뿌게시판",
-        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755569",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
       }
     },
     {
@@ -3020,43 +2695,45 @@
       }
     },
     {
-      "id": "dl_ruliweb-market_0d73f42927bdb375",
-      "slug": "ruliweb-market-board-read-a53f6bd6",
-      "title": "삼성 오디세이 S32DG700 32인치 게이밍 모니터 특가",
-      "summary": "삼성 오디세이 32인치 UHD 144Hz IPS 게이밍 모니터 S32DG700 결제가 599,250원 특가",
-      "description": "삼성 S32DG700 32인치 UHD 144Hz IPS 350nit 스마트기능 지원 게이밍 모니터입니다. 결제가 599,250원, 체감가 57만원대로 구매 가능합니다.",
+      "id": "dl_ppomppu-hot_fd947c356d2e7e88",
+      "slug": "ppomppu-hot-zboard-view-php-e1b8205f",
+      "title": "롯데온 헤드앤숄더 샴푸/트리트먼트 3개 + 미니샴푸 증정",
+      "summary": "헤드앤숄더 샴푸/트리트먼트 3개 구성, 중복쿠폰 및 카드할인 적용가 24,810원, 미니샴푸 1개 추가 증정",
+      "description": "두피 케어, 딥클린 등 종류별 선택 가능합니다. 28% 중복쿠폰과 7% 카드할인 적용 시 24,810원이며 미니샴푸 1개도 추가 증정 있습니다.",
       "brand": {
-        "name": "삼성전자"
+        "name": "롯데온"
       },
       "category": "shopping",
       "dealType": "discount",
-      "difficulty": "easy",
+      "difficulty": "normal",
       "price": {
-        "final": 599250,
+        "final": 24810,
         "currency": "KRW"
       },
       "limit": {
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-10T00:00:00+09:00",
+        "startAt": "2026-12-19T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
       "link": {
-        "url": "https://bbs.ruliweb.com/market/board/1020/read/109758"
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757549",
+        "label": "롯데온에서 보기"
       },
-      "tags": ["삼성", "오디세이", "모니터", "게이밍모니터", "S32DG700", "네이버"],
+      "howTo": ["28% 중복쿠폰 적용", "7% 카드할인 적용"],
+      "tags": ["롯데온", "헤드앤숄더", "샴푸", "트리트먼트", "할인", "특가"],
       "source": {
-        "name": "루리웹 예판·핫딜",
-        "url": "https://bbs.ruliweb.com/market/board/1020/read/109758",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
+        "name": "뽐뿌 뽐뿌게시판",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757549",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
-        "confidence": 0.9
+        "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -3200,6 +2877,49 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-12T10:52:48.132Z"
+      }
+    },
+    {
+      "id": "dl_ruliweb-market_3b6ee9565cb9882c",
+      "slug": "ruliweb-market-board-read-2a2e8455",
+      "title": "에픽게임즈 플레이트업! 무료 배포",
+      "summary": "에픽게임즈 스토어에서 플레이트업! 무료 배포 중",
+      "description": "플레이트업! 게임 무료 증정 혜택",
+      "brand": {
+        "name": "에픽게임즈"
+      },
+      "category": "shopping",
+      "dealType": "free",
+      "difficulty": "easy",
+      "price": {
+        "final": 0,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false,
+        "perPersonLimit": 1
+      },
+      "period": {
+        "startAt": "2026-12-19T00:00:00+09:00",
+        "endAt": "2026-12-20T01:00:00+09:00"
+      },
+      "link": {
+        "url": "https://store.epicgames.com/p/plateup-a99631",
+        "label": "에픽게임즈에서 받기"
+      },
+      "howTo": ["에픽게임즈 스토어 링크 접속", "로그인 후 게임 무료 구매(받기)"],
+      "caution": ["12월 20일 01:00까지만 무료로 제공됩니다."],
+      "tags": ["에픽게임즈", "플레이트업", "게임", "무료배포", "스토어"],
+      "source": {
+        "name": "루리웹 예판·핫딜",
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/110020",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
+        "method": "llm",
+        "confidence": 1
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -3404,100 +3124,52 @@
       }
     },
     {
-      "id": "dl_ruliweb-market_7ae6c5ccb0ef812d",
-      "slug": "ruliweb-market-board-read-ea5d74be",
-      "title": "아카데미과학 포켓몬 30주년 어서와! 피카츄 라스트 에디션",
-      "summary": "포켓몬 30주년 기념 어서와! 피카츄 최종 판매 및 1,000원 알림 쿠폰 적용",
-      "description": "국내 한정 소장용 특별 윈도우 패키지와 메시지 카드가 포함된 어서와! 피카츄 라스트 에디션 최종 판매입니다. 천원 알림 쿠폰을 적용할 수 있습니다.",
+      "id": "dl_ruliweb-market_a62ea4ed2d36d067",
+      "slug": "ruliweb-market-board-read-b9c453dd",
+      "title": "쿠팡플레이 와우 회원 박훈정 감독 신작 '슬픈 열대' 무료 시청",
+      "summary": "쿠팡 와우 회원 대상으로 12월 20일까지 혜택 적용 시 영화 '슬픈 열대'를 12월 26일까지 무료로 시청할 수 있습니다.",
+      "description": "박훈정 감독 신작 영화 '슬픈 열대'를 쿠팡 와우 회원 한정으로 12월 20일까지 혜택을 적용하면 12월 26일까지 무료로 시청 가능합니다.",
       "brand": {
-        "name": "아카데미과학"
-      },
-      "category": "shopping",
-      "dealType": "coupon",
-      "difficulty": "easy",
-      "price": {
-        "original": 78000,
-        "final": 77000,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": true
-      },
-      "period": {
-        "startAt": "2026-12-10T11:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "benefit": {
-        "amount": 1000,
-        "isMax": false
-      },
-      "link": {
-        "url": "https://bbs.ruliweb.com/market/board/1020/read/109759",
-        "label": "구매하러 가기"
-      },
-      "howTo": [
-        "아카데미과학 몬콜레 공식스토어에 접속합니다.",
-        "알림 받기 설정 후 1,000원 할인 쿠폰을 적용하여 구매합니다."
-      ],
-      "caution": [
-        "한정 수량 판매로 조기 마감될 수 있습니다.",
-        "본 판매 이후 추가 생산 및 판매가 진행되지 않는 한정판 상품입니다."
-      ],
-      "tags": ["포켓몬", "피카츄", "아카데미과학", "몬콜레", "네이버", "한정판", "쿠폰"],
-      "source": {
-        "name": "루리웹 예판·핫딜",
-        "url": "https://bbs.ruliweb.com/market/board/1020/read/109759",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
-        "method": "llm",
-        "confidence": 0.9
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
-      }
-    },
-    {
-      "id": "dl_ruliweb-market_91dade1159c1b8f5",
-      "slug": "ruliweb-market-board-read-e9277dd2",
-      "title": "T멤버십 더중앙플러스 2개월 무료 구독권",
-      "summary": "T멤버십 회원 대상 더중앙플러스 2개월 무료 이용권 제공",
-      "description": "T멤버십 Week 혜택으로 제공되는 더중앙플러스 2개월 무료 이용권 이벤트입니다.",
-      "brand": {
-        "name": "T멤버십"
+        "name": "쿠팡플레이"
       },
       "category": "culture",
       "dealType": "free",
-      "difficulty": "normal",
+      "difficulty": "easy",
       "price": {
         "final": 0,
         "currency": "KRW"
       },
       "limit": {
-        "firstComeFirstServed": false,
-        "perPersonLimit": 1
+        "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-07T00:00:00+09:00",
-        "endAt": "2026-12-11T23:59:59+09:00"
+        "startAt": "2026-12-19T00:00:00+09:00",
+        "endAt": "2026-12-20T23:59:59+09:00"
       },
       "link": {
-        "url": "https://bbs.ruliweb.com/market/board/1020/read/109565",
-        "label": "이벤트 확인하기"
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/110023",
+        "label": "혜택 확인하기"
       },
-      "howTo": ["더중앙플러스 회원가입", "쿠폰 등록 후 2개월 무료 이용"],
-      "caution": ["아이디당 쿠폰 1장 사용 가능", "더중앙플러스 회원가입 및 쿠폰 등록 필수"],
-      "tags": ["T멤버십", "중앙일보", "더중앙플러스", "구독권", "무료체험", "이벤트"],
+      "howTo": [
+        "쿠팡플레이에 접속합니다.",
+        "12월 20일까지 '슬픈 열대' 무료 시청 혜택을 적용합니다.",
+        "12월 26일까지 시청합니다."
+      ],
+      "caution": [
+        "쿠팡 와우 회원 전용 혜택입니다.",
+        "12월 20일까지 혜택을 적용해야 12월 26일까지 시청 가능합니다."
+      ],
+      "tags": ["쿠팡플레이", "와우회원", "슬픈열대", "영화", "무료시청", "박훈정", "OTT"],
       "source": {
         "name": "루리웹 예판·핫딜",
-        "url": "https://bbs.ruliweb.com/market/board/1020/read/109565",
-        "collectedAt": "2026-12-02T16:34:49.807Z",
+        "url": "https://bbs.ruliweb.com/market/board/1020/read/110023",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-02T16:34:49.807Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -3658,64 +3330,11 @@
       }
     },
     {
-      "id": "dl_ruliweb-market_e33c40af040aa423",
-      "slug": "ruliweb-market-board-read-abbde9fe",
-      "title": "루미 레이싱 콕핏 레볼루션 2종 예약 판매 (무료배송)",
-      "summary": "네이버 스마트스토어에서 루미 레이싱 콕핏 레볼루션 2종을 99,800원부터 예약 판매 중입니다.",
-      "description": "레이싱 게임용 루미 레이싱 콕핏 레볼루션 2종 예약 판매를 진행합니다. 기존 의자를 활용할 수 있는 모델부터 선택할 수 있습니다. 무료배송 혜택이 포함되어 있습니다.",
-      "brand": {
-        "name": "루미"
-      },
-      "category": "shopping",
-      "dealType": "discount",
-      "difficulty": "easy",
-      "price": {
-        "final": 99800,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "link": {
-        "url": "https://smartstore.naver.com/y7style/search?q=%EB%A3%A8%EB%AF%B8%20%EC%BD%95%ED%95%8F%20%EB%A0%88%EB%B3%BC%EB%A3%A8%EC%85%98",
-        "label": "구매하러 가기"
-      },
-      "howTo": [
-        "링크를 눌러 네이버 스마트스토어 상품 페이지에 접속합니다.",
-        "원하는 루미 콕핏 레볼루션 옵션을 선택하여 구매합니다."
-      ],
-      "tags": [
-        "루미",
-        "레이싱콕핏",
-        "게임거치대",
-        "레이싱게임",
-        "스마트스토어",
-        "무료배송",
-        "예약판매"
-      ],
-      "source": {
-        "name": "루리웹 예판·핫딜",
-        "url": "https://bbs.ruliweb.com/market/board/1020/read/109807",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
-      }
-    },
-    {
-      "id": "dl_steam-specials_30ae4dddd92a81bb",
-      "slug": "steam-specials-app-dead-by-daylight-f4b1d1c7",
-      "title": "Steam Dead by Daylight 60% 할인",
-      "summary": "Steam에서 Dead by Daylight를 정가 21,500원에서 60% 할인된 8,600원에 구매할 수 있습니다.",
-      "description": "Dead by Daylight 60% 특별 할인 판매",
+      "id": "dl_steam-specials_42853886f5d28cc5",
+      "slug": "steam-specials-app-cyberpunk-2077-77091124",
+      "title": "Steam 사이버펑크 2077 70% 할인",
+      "summary": "Steam에서 사이버펑크 2077을 정가 66,000원에서 70% 할인된 19,800원에 구매할 수 있습니다.",
+      "description": "CD PROJEKT RED의 오픈 월드 액션 어드벤처 RPG 게임 '사이버펑크 2077' Steam 특별 할인 판매입니다.",
       "brand": {
         "name": "Steam"
       },
@@ -3723,88 +3342,39 @@
       "dealType": "discount",
       "difficulty": "easy",
       "price": {
-        "original": 21500,
-        "final": 8600,
+        "original": 66000,
+        "final": 19800,
         "currency": "KRW"
       },
       "limit": {
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
+        "startAt": "2026-12-19T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
       "benefit": {
-        "amount": 12900,
+        "amount": 46200,
         "isMax": false
       },
       "link": {
-        "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/?snr=1_7_7_2300_150_2",
-        "label": "Steam에서 보기"
+        "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/?snr=1_7_7_2300_150_4",
+        "label": "스팀에서 구매하기"
       },
-      "howTo": ["Steam 제품 페이지에서 할인된 가격으로 구매"],
-      "tags": ["Steam", "스팀", "게임", "데드바이데이라이트", "할인"],
+      "howTo": ["Steam 상점 페이지 접속", "장바구니 추가 후 결제 진행"],
+      "caution": ["할인 종료 시 정상가로 환원됩니다."],
+      "tags": ["스팀", "Steam", "사이버펑크2077", "게임할인", "PC게임", "RPG"],
       "source": {
         "name": "Steam 특별 할인",
-        "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/?snr=1_7_7_2300_150_2",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
+        "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/?snr=1_7_7_2300_150_4",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 0.9
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
-      }
-    },
-    {
-      "id": "dl_steam-specials_408a2ef95dcb0969",
-      "slug": "steam-specials-app-vi-63fef2a5",
-      "title": "아머드 코어 VI 루비콘의 화염 50% 할인",
-      "summary": "Steam에서 아머드 코어 VI 루비콘의 화염을 정가 69,800원에서 50% 할인된 34,900원에 판매합니다.",
-      "description": "Steam에서 아머드 코어 VI 루비콘의 화염 게임을 50% 할인된 가격인 34,900원에 구매할 수 있는 특별 할인 행사입니다.",
-      "brand": {
-        "name": "Steam"
-      },
-      "category": "culture",
-      "dealType": "discount",
-      "difficulty": "easy",
-      "price": {
-        "original": 69800,
-        "final": 34900,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-11T00:00:00+09:00",
-        "endAt": null,
-        "deadlineUnknown": true
-      },
-      "benefit": {
-        "amount": 34900,
-        "isMax": false
-      },
-      "link": {
-        "url": "https://store.steampowered.com/app/1888160/%EC%95%84%EB%A8%B8%EB%93%9C_%EC%BD%94%EC%96%B4_VI_%EB%A3%A8%EB%B9%84%EC%BD%98%EC%9D%98_%ED%99%94%EC%97%BC/?snr=1_7_7_2300_150_1",
-        "label": "Steam에서 보기"
-      },
-      "howTo": [
-        "Steam 해당 제품 페이지에 접속합니다.",
-        "상품을 장바구니에 담고 결제를 진행합니다."
-      ],
-      "tags": ["Steam", "스팀", "게임", "게임할인", "아머드코어", "아머드코어6", "할인"],
-      "source": {
-        "name": "Steam 특별 할인",
-        "url": "https://store.steampowered.com/app/1888160/%EC%95%84%EB%A8%B8%EB%93%9C_%EC%BD%94%EC%96%B4_VI_%EB%A3%A8%EB%B9%84%EC%BD%98%EC%9D%98_%ED%99%94%EC%97%BC/?snr=1_7_7_2300_150_1",
-        "collectedAt": "2026-12-11T10:46:55.489Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-11T10:46:55.489Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
@@ -4001,11 +3571,11 @@
       }
     },
     {
-      "id": "dl_steam-specials_d484d4f96dd6f05d",
-      "slug": "steam-specials-app-cyberpunk-2077-13c2231b",
-      "title": "Cyberpunk 2077 70% 할인",
-      "summary": "스팀에서 Cyberpunk 2077을 70% 할인된 19,800원에 판매합니다.",
-      "description": "정상 가격 66,000원에서 70% 할인된 최종 할인가 19,800원입니다.",
+      "id": "dl_steam-specials_d83896c168755e8e",
+      "slug": "steam-specials-app-djmax-respect-v-d23e6577",
+      "title": "DJMAX RESPECT V 90% 할인",
+      "summary": "DJMAX RESPECT V를 90% 할인된 4,980원에 판매합니다.",
+      "description": "정상 가격 49,800원에서 90% 할인된 최종 할인가 4,980원에 DJMAX RESPECT V를 구매할 수 있습니다.",
       "brand": {
         "name": "Steam"
       },
@@ -4013,38 +3583,38 @@
       "dealType": "discount",
       "difficulty": "easy",
       "price": {
-        "original": 66000,
-        "final": 19800,
+        "original": 49800,
+        "final": 4980,
         "currency": "KRW"
       },
       "limit": {
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-10T00:00:00+09:00",
+        "startAt": "2026-12-19T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
       "benefit": {
-        "amount": 46200,
+        "amount": 44820,
         "isMax": false
       },
       "link": {
-        "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/?snr=1_7_7_2300_150_1",
-        "label": "스팀에서 구매하기"
+        "url": "https://store.steampowered.com/app/960170/DJMAX_RESPECT_V/?snr=1_7_7_2300_150_5",
+        "label": "상세 보기"
       },
-      "howTo": ["스팀 페이지 접속", "할인 가격으로 구매"],
-      "tags": ["스팀", "사이버펑크2077", "게임할인", "PC게임"],
+      "howTo": ["스팀 페이지 접속", "DJMAX RESPECT V 구매 진행"],
+      "tags": ["스팀", "게임", "DJMAX", "할인", "PC게임"],
       "source": {
         "name": "Steam 특별 할인",
-        "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/?snr=1_7_7_2300_150_1",
-        "collectedAt": "2026-12-10T09:11:45.198Z",
+        "url": "https://store.steampowered.com/app/960170/DJMAX_RESPECT_V/?snr=1_7_7_2300_150_5",
+        "collectedAt": "2026-12-19T00:05:33.644Z",
         "method": "llm",
-        "confidence": 1
+        "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-10T09:11:45.198Z"
+        "updatedAt": "2026-12-19T00:05:33.644Z"
       }
     },
     {
