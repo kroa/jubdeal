@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T03:28:10.766Z",
+  "generatedAt": "2026-12-30T01:46:24.212Z",
   "deals": [
     {
       "id": "dl_ajd-card-event_8f352758faf3037b",
@@ -270,63 +270,6 @@
       }
     },
     {
-      "id": "dl_clien-jirum_5823505abd3fbeb8",
-      "slug": "clien-jirum-board-jirum-24fee276",
-      "title": "[WearOS] YSR243 Clearline 외 워치 페이스 다수 일시 무료",
-      "summary": "WearOS용 유료 워치 페이스 다수 품목이 12월 23일 오전 9시까지 한시적으로 무료 배포됩니다.",
-      "description": "YSR243 Clearline Watch Face를 포함하여 다수의 유료 WearOS 워치 페이스가 구글 플레이스토어에서 무료로 전환되었습니다. 12월 23일 오전 9시까지 다운로드 가능합니다.",
-      "brand": {
-        "name": "YSR"
-      },
-      "category": "app",
-      "dealType": "free",
-      "difficulty": "easy",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-21T00:00:00+09:00",
-        "endAt": "2026-12-23T09:00:00+09:00"
-      },
-      "link": {
-        "url": "https://play.google.com/store/apps/details?id=com.YSR.watchface.app.lcd.switchboard.digital",
-        "label": "구글 플레이스토어에서 확인"
-      },
-      "howTo": [
-        "제공된 구글 플레이스토어 링크에 접속합니다.",
-        "무료로 표시된 워치 페이스를 설치 또는 라이브러리에 추가합니다."
-      ],
-      "caution": [
-        "12월 23일 오전 9시까지만 무료로 제공됩니다.",
-        "WearOS 운영체제를 사용하는 스마트워치에서만 사용 가능합니다."
-      ],
-      "tags": [
-        "WearOS",
-        "워치페이스",
-        "갤럭시워치",
-        "구글플레이",
-        "무료배포",
-        "YSR",
-        "스마트워치",
-        "안드로이드"
-      ],
-      "source": {
-        "name": "클리앙 알뜰구매",
-        "url": "https://www.clien.net/service/board/jirum/19312003",
-        "collectedAt": "2026-12-22T02:32:33.174Z",
-        "method": "llm",
-        "confidence": 1
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-22T02:32:33.174Z"
-      }
-    },
-    {
       "id": "dl_clien-jirum_5b8e195ab92d4abe",
       "slug": "clien-jirum-board-jirum-33b84366",
       "title": "[에픽스토어] 모뉴먼트 밸리 3 무료 배포",
@@ -526,6 +469,51 @@
       }
     },
     {
+      "id": "dl_clien-jirum_8be4dfb78e3fe7ce",
+      "slug": "clien-jirum-board-jirum-a8934f40",
+      "title": "[WearOS] SamWatch Analog N 2025 워치페이스 일시 무료 배포",
+      "summary": "WearOS용 유료 워치페이스 SamWatch Analog N 2025를 12월 31일 오전 9시까지 무료로 다운로드할 수 있습니다.",
+      "description": "구글 플레이 스토어에서 유료로 판매되는 WearOS용 SamWatch Analog N 2025 워치페이스가 12월 31일 오전 9시까지 한시적으로 무료 배포됩니다.",
+      "brand": {
+        "name": "SamWatch"
+      },
+      "category": "app",
+      "dealType": "free",
+      "difficulty": "easy",
+      "price": {
+        "final": 0,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-30T00:00:00+09:00",
+        "endAt": "2026-12-31T09:00:00+09:00"
+      },
+      "link": {
+        "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_analog_n_2025",
+        "label": "구글 플레이에서 다운로드"
+      },
+      "howTo": [
+        "링크를 통해 구글 플레이 스토어 페이지로 이동합니다.",
+        "무료로 설치하거나 라이브러리에 추가합니다."
+      ],
+      "caution": ["12월 31일 오전 9시까지 한시적으로 무료 배포됩니다."],
+      "tags": ["WearOS", "워치페이스", "스마트워치", "구글플레이", "일시무료", "앱"],
+      "source": {
+        "name": "클리앙 알뜰구매",
+        "url": "https://www.clien.net/service/board/jirum/19317314",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-30T01:46:24.212Z"
+      }
+    },
+    {
       "id": "dl_clien-jirum_a31f418ee5b54ec3",
       "slug": "clien-jirum-board-jirum-7714afd3",
       "title": "AstraTime Autumn Frame 워치 페이스 일시무료",
@@ -571,10 +559,10 @@
     {
       "id": "dl_clien-jirum_bc04156d3fb1f0cf",
       "slug": "clien-jirum-board-jirum-6684bc6f",
-      "title": "[WearOS] IWF HC IIB 워치 페이스 일시 무료 배포",
-      "summary": "유료 Wear OS 워치 페이스 'IWF HC IIB'를 12월 30일 오전 9시까지 무료로 다운로드할 수 있습니다.",
+      "title": "Wear OS IWF HC IIB 워치페이스 일시 무료 배포",
+      "summary": "유료 스마트워치 페이스 'IWF HC IIB' 구글 플레이스토어 일시 무료 다운로드",
       "brand": {
-        "name": "Wear OS"
+        "name": "IWF"
       },
       "category": "app",
       "dealType": "free",
@@ -592,32 +580,21 @@
       },
       "link": {
         "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.iwf_hc_iiB",
-        "label": "플레이스토어 바로가기"
+        "label": "Google Play에서 받기"
       },
-      "howTo": [
-        "구글 플레이스토어 링크에 접속합니다.",
-        "설치 버튼을 눌러 워치 페이스를 무료로 다운로드합니다."
-      ],
-      "caution": ["내일(12월 30일) 오전 9시까지만 한시적으로 무료 배포됩니다."],
-      "tags": [
-        "WearOS",
-        "워치페이스",
-        "갤럭시워치",
-        "스마트워치",
-        "구글플레이",
-        "일시무료",
-        "앱할인"
-      ],
+      "howTo": ["구글 플레이스토어 링크 접속", "Wear OS 지원 기기 계정으로 무료 설치 및 다운로드"],
+      "caution": ["2026년 12월 30일 오전 9시까지 한시적 무료 배포", "Wear OS 기기에서만 호환 가능"],
+      "tags": ["WearOS", "스마트워치", "워치페이스", "무료앱", "구글플레이", "IWF", "안드로이드"],
       "source": {
         "name": "클리앙 알뜰구매",
         "url": "https://www.clien.net/service/board/jirum/19316871",
-        "collectedAt": "2026-12-29T03:28:10.766Z",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-29T03:28:10.766Z"
+        "updatedAt": "2026-12-30T01:46:24.212Z"
       }
     },
     {
@@ -659,51 +636,6 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-24T01:08:22.091Z"
-      }
-    },
-    {
-      "id": "dl_culture-portal-free_d8d6d14542af5297",
-      "slug": "culture-portal-free-onecltinfo-onecltinfoview-do-b5e0ef64",
-      "title": "갤러리 제이원 서울 류이섭 개인전 <from the Nature> 무료 관람",
-      "summary": "갤러리 제이원 서울에서 열리는 류이섭 작가의 <from the Nature> 개인전을 무료로 관람할 수 있습니다.",
-      "description": "갤러리 제이원 서울에서 류이섭 작가의 <from the Nature> 개인전이 무료로 진행됩니다. 월-금 12:00~18:00, 토 11:00~17:00 관람 가능하며 일요일은 휴무입니다.",
-      "brand": {
-        "name": "갤러리 제이원"
-      },
-      "category": "culture",
-      "dealType": "free",
-      "difficulty": "easy",
-      "price": {
-        "final": 0,
-        "currency": "KRW"
-      },
-      "limit": {
-        "firstComeFirstServed": false
-      },
-      "period": {
-        "startAt": "2026-12-07T00:00:00+09:00",
-        "endAt": "2026-12-22T23:59:59+09:00"
-      },
-      "link": {
-        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=410422&menuNo=200010&pageIndex=1",
-        "label": "자세히 보기"
-      },
-      "howTo": ["갤러리 제이원 서울(서울특별시 종로구 팔판길 13)에 방문하여 무료 관람"],
-      "caution": [
-        "월-금 12:00~18:00 / 토 11:00~17:00 (일요일 휴무)",
-        "공연 일정은 운영사에 따라 변경될 수 있으니 사전 확인 권장"
-      ],
-      "tags": ["전시", "무료전시", "갤러리제이원", "류이섭", "개인전", "서울전시", "문화생활"],
-      "source": {
-        "name": "문화포털 문화정보",
-        "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?pblprfrSn=410422&menuNo=200010&pageIndex=1",
-        "collectedAt": "2026-12-22T02:32:33.174Z",
-        "method": "llm",
-        "confidence": 0.95
-      },
-      "meta": {
-        "verified": false,
-        "updatedAt": "2026-12-22T02:32:33.174Z"
       }
     },
     {
@@ -1106,6 +1038,50 @@
       "meta": {
         "verified": false,
         "updatedAt": "2026-12-29T03:28:10.766Z"
+      }
+    },
+    {
+      "id": "dl_dealbada-hotdeal_deb5c5a63671c9c0",
+      "slug": "dealbada-hotdeal-bbs-board-php-9220b773",
+      "title": "아임닭 치킨팝콘 돈까스맛 100g 20팩+1팩 임박상품",
+      "summary": "아임닭 치킨팝콘 돈까스맛 20팩+1팩을 24,900원 무료배송에 선착순 100명 한정 판매합니다.",
+      "description": "카카오 쇼핑에서 아임닭 치킨팝콘 돈까스맛 100g 20팩에 사은품 1팩을 더한 총 21팩을 24,900원에 판매합니다. 옵션 3번 선택 시 적용되며 1팩당 약 1,186원꼴입니다. 유통기한 임박 상품으로 선착순 100명 한정입니다.",
+      "brand": {
+        "name": "아임닭"
+      },
+      "category": "food",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 24900,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": true,
+        "quantity": 100
+      },
+      "period": {
+        "startAt": "2026-12-30T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573635&page=1",
+        "label": "핫딜 확인하기"
+      },
+      "howTo": ["옵션 3번을 선택하여 사은품 포함 21팩 구성을 구매합니다."],
+      "caution": ["유통기한 임박 상품입니다.", "선착순 100명 한정으로 조기 품절될 수 있습니다."],
+      "tags": ["아임닭", "치킨팝콘", "카카오", "간식", "닭가슴살", "임박특가"],
+      "source": {
+        "name": "딜바다 국내핫딜",
+        "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573635&page=1",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-30T01:46:24.212Z"
       }
     },
     {
@@ -1886,9 +1862,9 @@
     {
       "id": "dl_kakamuka-nearexpiry_32545e6871c200e1",
       "slug": "kakamuka-nearexpiry-category-display-ae0ac153",
-      "title": "사조 불고기맛 후랑크 70g 30개 핫바",
-      "summary": "사조 불고기맛 후랑크 70g 30개를 45,000원에서 67% 할인된 15,000원에 판매합니다.",
-      "description": "사조 불고기맛 후랑크 70g 30개(핫바 아이스박스 포장) 세일 상품입니다. 소비자가 45,000원에서 15,000원으로 할인 판매 중입니다.",
+      "title": "사조 불고기맛 후랑크 70g x 30개 핫바 아이스박스 세일",
+      "summary": "사조 불고기맛 후랑크 핫바 30개를 소비자가 45,000원에서 67% 할인된 15,000원에 판매합니다.",
+      "description": "사조 불고기맛 후랑크 70g x 30개 구성 상품으로, 소비기한은 2027년 1월 8일까지입니다. 아이스박스 포장으로 발송됩니다.",
       "brand": {
         "name": "사조"
       },
@@ -1904,7 +1880,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-29T00:00:00+09:00",
+        "startAt": "2026-12-30T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -1914,21 +1890,24 @@
       },
       "link": {
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EC%82%AC%EC%A1%B0-%EB%B6%88%EA%B3%A0%EA%B8%B0%EB%A7%9B-%ED%9B%84%EB%9E%91%ED%81%AC-70g-x-30%EA%B0%9C-%ED%95%AB%EB%B0%94-%EC%95%84%EC%9D%B4%EC%8A%A4%EB%B0%95%EC%8A%A4-270108/16045/category/28/display/1/",
-        "label": "구매하러 가기"
+        "label": "구매하기"
       },
-      "howTo": ["판매 페이지에 접속하여 상품을 구매합니다."],
-      "caution": ["소비기한 또는 재고 상황에 따라 조기 품절될 수 있습니다."],
-      "tags": ["사조", "후랑크", "핫바", "소시지", "할인특가", "까까무카"],
+      "howTo": ["판매 페이지에 접속합니다.", "상품 옵션 및 수량을 확인한 후 구매를 진행합니다."],
+      "caution": [
+        "소비기한은 2027년 1월 8일까지입니다.",
+        "재고 소진 시 가격이 변동되거나 조기 마감될 수 있습니다."
+      ],
+      "tags": ["사조", "후랑크", "핫바", "식품할인", "특가", "소시지"],
       "source": {
         "name": "까까무카 소비기한 임박",
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%EC%82%AC%EC%A1%B0-%EB%B6%88%EA%B3%A0%EA%B8%B0%EB%A7%9B-%ED%9B%84%EB%9E%91%ED%81%AC-70g-x-30%EA%B0%9C-%ED%95%AB%EB%B0%94-%EC%95%84%EC%9D%B4%EC%8A%A4%EB%B0%95%EC%8A%A4-270108/16045/category/28/display/1/",
-        "collectedAt": "2026-12-29T03:28:10.766Z",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-29T03:28:10.766Z"
+        "updatedAt": "2026-12-30T01:46:24.212Z"
       }
     },
     {
@@ -1984,9 +1963,8 @@
     {
       "id": "dl_kakamuka-nearexpiry_c0a75e0b8f649f34",
       "slug": "kakamuka-nearexpiry-category-display-c9e81680",
-      "title": "크라시에 가루쿡 타노시이 와플야상 35g",
-      "summary": "크라시에 가루쿡 타노시이 와플야상(소비기한 27년 1월 28일)을 정가 5,500원에서 72% 할인된 1,500원에 판매합니다.",
-      "description": "까까무카에서 크라시에 가루쿡 타노시이 와플야상 35g(소비기한 2027년 1월 28일)을 정가 5,500원에서 할인된 1,500원에 판매합니다.",
+      "title": "크라시에 가루쿡 타노시이 와플야상 35g 특가 할인",
+      "summary": "소비자가 5,500원인 크라시에 가루쿡 타노시이 와플야상 35g을 1,500원에 할인 판매합니다.",
       "brand": {
         "name": "크라시에"
       },
@@ -2002,7 +1980,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-29T00:00:00+09:00",
+        "startAt": "2026-12-30T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -2014,22 +1992,19 @@
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%ED%81%AC%EB%9D%BC%EC%8B%9C%EC%97%90-%EA%B0%80%EB%A3%A8%EC%BF%A1-%ED%83%80%EB%85%B8%EC%8B%9C%EC%9D%B4-%EC%99%80%ED%94%8C%EC%95%BC%EC%83%81-35g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-270128/15920/category/28/display/1/",
         "label": "구매하러 가기"
       },
-      "howTo": ["상품 페이지에 접속하여 주문 및 결제를 진행합니다."],
-      "caution": [
-        "소비기한은 2027년 1월 28일까지입니다.",
-        "재고 소진 시 가격이 변동되거나 조기 품절될 수 있습니다."
-      ],
-      "tags": ["까까무카", "크라시에", "가루쿡", "와플야상", "간식", "식품", "할인특가"],
+      "howTo": ["링크 페이지에 접속하여 상품을 구매합니다."],
+      "caution": ["소비기한: 2027년 1월 28일", "재고 소진 시 조기 마감될 수 있습니다."],
+      "tags": ["크라시에", "가루쿡", "와플야상", "간식", "소비기한임박", "할인"],
       "source": {
         "name": "까까무카 소비기한 임박",
         "url": "https://kakamuka.com/product/%EC%84%B8%EC%9D%BC-%ED%81%AC%EB%9D%BC%EC%8B%9C%EC%97%90-%EA%B0%80%EB%A3%A8%EC%BF%A1-%ED%83%80%EB%85%B8%EC%8B%9C%EC%9D%B4-%EC%99%80%ED%94%8C%EC%95%BC%EC%83%81-35g-%EC%86%8C%EB%B9%84%EA%B8%B0%ED%95%9C-270128/15920/category/28/display/1/",
-        "collectedAt": "2026-12-29T03:28:10.766Z",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
         "method": "llm",
         "confidence": 0.95
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-29T03:28:10.766Z"
+        "updatedAt": "2026-12-30T01:46:24.212Z"
       }
     },
     {
@@ -2129,9 +2104,9 @@
     {
       "id": "dl_megagtv-refurb_d170a039d426fa62",
       "slug": "megagtv-refurb-product-detail-html-c7ae3f37",
-      "title": "삼성 50인치 4K UHD 스마트 TV (50TU7000) 할인",
-      "summary": "삼성 50인치 4K UHD 스마트 TV를 정가 대비 약 49% 할인된 600,000원에 판매합니다.",
-      "description": "삼성전자의 50인치 4K UHD 스마트 TV(모델명: 50TU7000) 제품입니다. 스탠드형 또는 벽걸이형으로 설치가 가능합니다.",
+      "title": "삼성 50인치 4K UHD 스마트TV (50TU7000)",
+      "summary": "삼성 50인치 4K UHD 스마트TV를 소비자가 118만원에서 할인된 60만원에 판매합니다.",
+      "description": "삼성 50인치 4K UHD 스마트TV (50TU7000) 스탠드 및 벽걸이 설치 가능 모델입니다.",
       "brand": {
         "name": "삼성전자"
       },
@@ -2147,7 +2122,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-29T00:00:00+09:00",
+        "startAt": "2026-12-30T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -2159,34 +2134,26 @@
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
         "label": "구매하러 가기"
       },
-      "howTo": [
-        "상세 페이지 접속",
-        "스탠드 또는 벽걸이 설치 옵션 선택",
-        "구매하기 버튼 클릭 및 결제"
-      ],
-      "caution": [
-        "재고 소진 시 조기 종료될 수 있습니다.",
-        "설치 방식에 따라 추가 비용이 발생할 수 있으니 상세 페이지를 확인하세요."
-      ],
-      "tags": ["삼성TV", "50인치TV", "4K", "UHD", "스마트TV", "가전할인", "리퍼TV", "메가몰"],
+      "howTo": ["판매 페이지에서 옵션 선택 후 구매"],
+      "tags": ["삼성TV", "50인치TV", "스마트TV", "4KTV", "리퍼TV", "가전할인"],
       "source": {
         "name": "메가몰 리퍼 TV",
         "url": "https://megagtv.com/product/detail.html?product_no=36&cate_no=23&display_group=1",
-        "collectedAt": "2026-12-29T03:28:10.766Z",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 0.9
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-29T03:28:10.766Z"
+        "updatedAt": "2026-12-30T01:46:24.212Z"
       }
     },
     {
       "id": "dl_megagtv-refurb_f1c28e854a8aaf56",
       "slug": "megagtv-refurb-product-detail-html-2460fcef",
-      "title": "삼성TV 75TU690T 75인치 4K UHD 스마트TV",
-      "summary": "삼성 75인치 4K UHD 스마트TV를 소비자가 2,390,000원에서 할인된 865,000원에 판매합니다.",
-      "description": "메가몰에서 삼성 75인치 4K UHD 스마트TV(75TU690T)를 소비자가 2,390,000원에서 할인된 판매가 865,000원에 판매 중입니다.",
+      "title": "삼성 75인치 4K UHD 스마트TV 75TU690T 특가",
+      "summary": "삼성 75인치 4K UHD 스마트TV를 정가 2,390,000원에서 할인된 865,000원에 구매할 수 있습니다.",
+      "description": "메가몰에서 판매 중인 삼성 75인치 4K UHD 스마트TV(75TU690T) 할인 상품입니다.",
       "brand": {
         "name": "삼성전자"
       },
@@ -2202,7 +2169,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-29T00:00:00+09:00",
+        "startAt": "2026-12-30T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -2212,21 +2179,21 @@
       },
       "link": {
         "url": "https://megagtv.com/product/detail.html?product_no=467&cate_no=23&display_group=1",
-        "label": "구매하기"
+        "label": "구매하러 가기"
       },
       "howTo": ["판매 페이지에 접속하여 상품을 구매합니다."],
-      "caution": ["리퍼브 상품 특성상 재고 소진 시 조기 마감될 수 있습니다."],
-      "tags": ["삼성전자", "스마트TV", "75인치TV", "4KTV", "메가몰", "리퍼TV", "가전할인"],
+      "caution": ["리퍼브 상품 여부 및 배송비, A/S 조건을 상세 페이지에서 확인하세요."],
+      "tags": ["삼성TV", "75인치TV", "스마트TV", "4KUHD", "가전", "특가", "할인"],
       "source": {
         "name": "메가몰 리퍼 TV",
         "url": "https://megagtv.com/product/detail.html?product_no=467&cate_no=23&display_group=1",
-        "collectedAt": "2026-12-29T03:28:10.766Z",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 0.9
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-29T03:28:10.766Z"
+        "updatedAt": "2026-12-30T01:46:24.212Z"
       }
     },
     {
@@ -2860,6 +2827,90 @@
       }
     },
     {
+      "id": "dl_ppomppu-hot_a236ae89699fedf1",
+      "slug": "ppomppu-hot-zboard-view-php-deb2fc52",
+      "title": "[G마켓] TSA 금고형 여행용 캐리어",
+      "summary": "지퍼 없는 TSA 금고형 여행용 캐리어를 36,910원 무료배송에 구매할 수 있습니다.",
+      "brand": {
+        "name": "G마켓"
+      },
+      "category": "shopping",
+      "dealType": "discount",
+      "difficulty": "easy",
+      "price": {
+        "final": 36910,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-30T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759647",
+        "label": "보러가기"
+      },
+      "howTo": ["링크를 통해 상품 페이지로 이동 후 구매"],
+      "tags": ["G마켓", "캐리어", "여행용캐리어", "TSA캐리어", "금고형캐리어"],
+      "source": {
+        "name": "뽐뿌 뽐뿌게시판",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759647",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
+        "method": "llm",
+        "confidence": 0.85
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-30T01:46:24.212Z"
+      }
+    },
+    {
+      "id": "dl_ppomppu-hot_b7e2ea61e30f6f9d",
+      "slug": "ppomppu-hot-zboard-view-php-9e821cc8",
+      "title": "[G마켓] 구룡포 황제 햇과메기 10마리 야채 풀세트 (19,900원)",
+      "summary": "구룡포 햇과메기 10마리와 야채 풀세트를 쿠폰 적용가 19,900원에 구매할 수 있습니다.",
+      "description": "구룡포 햇과메기 10마리 야채 풀세트 쿠폰 적용 시 19,900원 특가입니다. 물미역과 야채가 포함되어 있으며 2세트 구매 시 쥐포 증정 혜택이 있습니다.",
+      "brand": {
+        "name": "G마켓"
+      },
+      "category": "food",
+      "dealType": "coupon",
+      "difficulty": "easy",
+      "price": {
+        "final": 19900,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2026-12-30T00:00:00+09:00",
+        "endAt": null,
+        "deadlineUnknown": true
+      },
+      "link": {
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759650",
+        "label": "구매하러 가기"
+      },
+      "howTo": ["쿠폰 적용 후 19,900원에 결제"],
+      "caution": ["2세트 구매 시 쥐포 증정"],
+      "tags": ["G마켓", "과메기", "햇과메기", "구룡포과메기", "식품", "특가"],
+      "source": {
+        "name": "뽐뿌 뽐뿌게시판",
+        "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759650",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
+        "method": "llm",
+        "confidence": 0.95
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-30T01:46:24.212Z"
+      }
+    },
+    {
       "id": "dl_ppomppu-hot_f797f4da2d31d92c",
       "slug": "ppomppu-hot-zboard-view-php-79a6e465",
       "title": "[롯데온] 커클랜드 울트라 클린팩 캡슐세제 140팩",
@@ -3107,6 +3158,64 @@
       }
     },
     {
+      "id": "dl_seoul-culture-free_81ae6c5c98a073fb",
+      "slug": "seoul-culture-free-cultureevent-view-do-6ab2f4a5",
+      "title": "[김근태기념도서관] 전시 연계프로그램 <작가와의 대화×신수와> 무료 강연",
+      "summary": "김근태기념도서관 《동행: 함께 살아가기 위해》 전시 연계 작가와의 대화(신수와 작가) 무료 강연 참여자 모집",
+      "description": "민주주의·인권 기획전 《동행: 함께 살아가기 위해》 연계 프로그램으로, 참여작가 신수와와 함께 작품 세계와 '동행'의 의미에 대한 이야기를 나누는 무료 문화 프로그램입니다.",
+      "brand": {
+        "name": "김근태기념도서관"
+      },
+      "category": "culture",
+      "dealType": "free",
+      "difficulty": "normal",
+      "price": {
+        "final": 0,
+        "currency": "KRW"
+      },
+      "limit": {
+        "firstComeFirstServed": false
+      },
+      "period": {
+        "startAt": "2027-01-03T14:00:00+09:00",
+        "endAt": "2027-01-03T16:00:00+09:00"
+      },
+      "link": {
+        "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160686&menuNo=200008",
+        "label": "상세정보 확인"
+      },
+      "howTo": [
+        "도봉구통합도서관 홈페이지 또는 서울 공공서비스예약에서 프로그램 신청",
+        "2027년 1월 3일(일) 14시 행사 시작 5분 전까지 김근태기념도서관 2층 공간, 마루 입장"
+      ],
+      "caution": [
+        "신청 취소 시 행사 3일 전까지 연락 필요 (대기자는 취소 발생 시 문자로 안내)",
+        "도서관 주차공간이 협소하므로 대중교통 또는 인근 공영주차장 이용 권장",
+        "원활한 진행을 위해 프로그램 시작 5분 전까지 입장"
+      ],
+      "tags": [
+        "김근태기념도서관",
+        "작가와의대화",
+        "무료강연",
+        "전시연계",
+        "신수와",
+        "도봉구",
+        "문화행사",
+        "서울공공서비스예약"
+      ],
+      "source": {
+        "name": "서울문화포털 문화행사",
+        "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160686&menuNo=200008",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
+        "method": "llm",
+        "confidence": 0.9
+      },
+      "meta": {
+        "verified": false,
+        "updatedAt": "2026-12-30T01:46:24.212Z"
+      }
+    },
+    {
       "id": "dl_steam-specials_048f0799e6618fea",
       "slug": "steam-specials-app-cyberpunk-2077-74895163",
       "title": "Steam 사이버펑크 2077 70% 할인",
@@ -3302,9 +3411,9 @@
     {
       "id": "dl_steam-specials_d484d4f96dd6f05d",
       "slug": "steam-specials-app-cyberpunk-2077-13c2231b",
-      "title": "Steam Cyberpunk 2077 70% 할인",
-      "summary": "Steam에서 Cyberpunk 2077을 정가 66,000원에서 70% 할인된 19,800원에 구매할 수 있습니다.",
-      "description": "Cyberpunk 2077 게임을 70% 할인된 19,800원에 판매합니다.",
+      "title": "Steam 사이버펑크 2077 70% 특별 할인",
+      "summary": "사이버펑크 2077을 정가 66,000원에서 70% 할인된 19,800원에 구매할 수 있습니다.",
+      "description": "Steam에서 사이버펑크 2077을 70% 할인된 19,800원에 판매 중입니다.",
       "brand": {
         "name": "Steam"
       },
@@ -3320,7 +3429,7 @@
         "firstComeFirstServed": false
       },
       "period": {
-        "startAt": "2026-12-28T00:00:00+09:00",
+        "startAt": "2026-12-30T00:00:00+09:00",
         "endAt": null,
         "deadlineUnknown": true
       },
@@ -3330,23 +3439,21 @@
       },
       "link": {
         "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/?snr=1_7_7_2300_150_1",
-        "label": "Steam에서 구매하기"
+        "label": "스팀에서 보기"
       },
-      "howTo": [
-        "링크를 통해 Steam 구매 페이지에 접속합니다.",
-        "70% 할인가인 19,800원에 게임을 구매합니다."
-      ],
-      "tags": ["Steam", "스팀", "Cyberpunk2077", "사이버펑크2077", "게임할인", "PC게임"],
+      "howTo": ["Steam 제품 페이지에 접속", "장바구니에 담기 후 결제 진행"],
+      "caution": ["할인 종료 시 정상 가격으로 복구됩니다."],
+      "tags": ["스팀", "Steam", "사이버펑크2077", "게임할인", "PC게임"],
       "source": {
         "name": "Steam 특별 할인",
         "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/?snr=1_7_7_2300_150_1",
-        "collectedAt": "2026-12-28T00:33:19.935Z",
+        "collectedAt": "2026-12-30T01:46:24.212Z",
         "method": "llm",
-        "confidence": 0.95
+        "confidence": 0.9
       },
       "meta": {
         "verified": false,
-        "updatedAt": "2026-12-28T00:33:19.935Z"
+        "updatedAt": "2026-12-30T01:46:24.212Z"
       }
     },
     {
